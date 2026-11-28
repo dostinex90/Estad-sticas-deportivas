@@ -1,14 +1,15 @@
 # Bundesliga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-27 19:10 UTC_
+_Actualizado automáticamente: 2026-11-28 17:39 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-11-27 Werder Bremen vs MGladbach                       47%   24%   28%    62%   64%  1-1
   2026-11-28 FC Koln vs Elversberg                            49%   25%   27%    60%   62%  1-1
   2026-11-28 Mainz vs Union Berlin                            54%   23%   23%    62%   61%  1-1
   2026-11-28 Paderborn vs Schalke 04                          44%   26%   30%    55%   59%  1-1
@@ -23,6 +24,7 @@ Pronósticos de los próximos 15 partidos
   2026-12-05 Ein Frankfurt vs Werder Bremen                   54%   23%   23%    64%   63%  1-1
   2026-12-05 RB Leipzig vs Mainz                              60%   21%   19%    67%   64%  2-1
   2026-12-05 Elversberg vs Stuttgart                          25%   23%   52%    64%   64%  1-1
+  2026-12-05 Freiburg vs Hoffenheim                           44%   25%   30%    59%   62%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

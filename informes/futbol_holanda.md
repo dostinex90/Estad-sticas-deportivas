@@ -1,14 +1,15 @@
 # Eredivisie: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-27 19:10 UTC_
+_Actualizado automáticamente: 2026-11-28 17:39 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-11-27 Groningen vs Willem II                           66%   19%   15%    67%   61%  2-1
   2026-11-28 Excelsior vs Telstar                             37%   25%   38%    62%   64%  1-1
   2026-11-28 PSV Eindhoven vs Go Ahead Eagles                 72%   16%   11%    73%   61%  2-1
   2026-11-28 Cambuur vs Sparta Rotterdam                      33%   24%   43%    66%   67%  1-1
@@ -23,6 +24,7 @@ Pronósticos de los próximos 15 partidos
   2026-12-05 AZ Alkmaar vs PSV Eindhoven                      27%   24%   49%    65%   65%  1-1
   2026-12-05 For Sittard vs Zwolle                            43%   25%   32%    61%   64%  1-1
   2026-12-06 Heerenveen vs Cambuur                            61%   21%   18%    68%   64%  2-1
+  2026-12-06 Ajax vs Utrecht                                  53%   23%   24%    65%   65%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
