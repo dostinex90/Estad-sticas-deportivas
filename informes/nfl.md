@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-11-28 17:39 UTC_
+_Actualizado automáticamente: 2026-11-29 17:59 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -8,17 +8,17 @@ _Actualizado automáticamente: 2026-11-28 17:39 UTC_
 Pronósticos semana 12 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  WAS @ ARI   2026-11-29         33.8%      +5.1      +6.5   +1.4   46.8     41.5   +0.2
-  NO @ CIN    2026-11-29         77.2%      -9.1      -9.5   -0.4   51.0     48.5   -0.5
-  LV @ CLE    2026-11-29         76.6%      -8.9      -4.5   +4.4   46.9     38.5   -0.2
+  WAS @ ARI   2026-11-29         33.8%      +5.1      +6.5   +1.4   46.8     42.5   +0.2
+  NO @ CIN    2026-11-29         77.2%      -9.1      -9.5   -0.4   51.0     47.5   -0.5
+  LV @ CLE    2026-11-29         76.6%      -8.9      -6.0   +2.9   46.9     37.5   -0.1
   BAL @ HOU   2026-11-29         75.1%      -8.3      -6.5   +1.8   46.6     47.5   -0.2
-  NYG @ IND   2026-11-29         49.4%      +0.2      +5.5   +5.3   45.9     41.5   -0.8
-  TEN @ JAX   2026-11-29         89.8%     -15.5     -14.0   +1.5   47.0     48.5   -0.8
-  NE @ LAC    2026-11-29         23.7%      +8.8      +3.0   -5.8   43.3     34.5   +0.5
-  NYJ @ MIA   2026-11-29         44.9%      +1.6      +5.5   +3.9   41.5     39.5   -0.0
-  ATL @ MIN   2026-11-29         69.1%      -6.1      -7.0   -0.9   37.2     41.5   -0.0
-  SEA @ SF    2026-11-29         44.8%      +1.6      +1.5   -0.1   46.3     42.5   -0.3
-  CAR @ TB    2026-11-30         63.1%      -4.1      -3.0   +1.1   47.3     43.5   +0.0
+  NYG @ IND   2026-11-29         49.6%      +0.1      +4.5   +4.4   45.9     41.5   -0.7
+  TEN @ JAX   2026-11-29         89.8%     -15.5     -13.5   +2.0   47.0     47.5   -0.8
+  NE @ LAC    2026-11-29         23.7%      +8.8      +3.0   -5.8   43.3     36.5   +0.5
+  NYJ @ MIA   2026-11-29         44.9%      +1.6      +6.5   +4.9   41.5     39.5   -0.0
+  ATL @ MIN   2026-11-29         69.1%      -6.1      -6.5   -0.4   37.2     41.5   -0.0
+  SEA @ SF    2026-11-29         44.8%      +1.6      +1.5   -0.1   46.3     40.5   -0.3
+  CAR @ TB    2026-11-30         65.3%      -4.8      -3.0   +1.8   47.3     43.5   +0.7
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
@@ -38,6 +38,8 @@ Pronósticos semana 12 — 2026
     ATL @ MIN    bajas ATL: Jahan Dotson (WR) -0.6, Matthew Bergeron (G) -0.3, Zachariah Branch (WR) -0.2
     SEA @ SF     bajas SF: Jordan Watkins (WR) -0.6
     SEA @ SF     bajas SEA: Quenton Nelson (G) -0.3, Abraham Lucas (T) -0.2
+    CAR @ TB     bajas TB: Antoine Winfield Jr. (S) -0.4
+    CAR @ TB     bajas CAR: Bobby Okereke (LB) -0.7, Patrick Jones II (LB) -0.5
 ```
 
 ## Probabilidades de playoffs
@@ -71,16 +73,16 @@ Simulación de la temporada 2026 (5000 simulaciones, 104 partidos pendientes)
   Chicago Bears                    12.4  ███████████████████░  94.0%     42.6%     11.4%
   Detroit Lions                    11.8  ██████████████████░░  91.5%     32.6%      8.0%
   Minnesota Vikings                11.3  ██████████████████░░  88.4%     24.6%      5.2%
-  New York Giants                   9.5  ████████████████░░░░  77.7%     77.4%      0.3%
+  New York Giants                   9.5  ████████████████░░░░  77.7%     77.3%      0.3%
   Seattle Seahawks                 10.3  █████████████░░░░░░░  62.8%      3.9%      1.4%
-  Carolina Panthers                 7.9  ██████████░░░░░░░░░░  50.8%     50.6%      0.0%
   Los Angeles Rams                 10.3  ██████████░░░░░░░░░░  50.0%      2.3%      0.5%
-  Tampa Bay Buccaneers              7.1  ███████░░░░░░░░░░░░░  37.3%     37.2%      0.0%
+  Carolina Panthers                 7.9  ██████████░░░░░░░░░░  49.6%     49.4%      0.0%
+  Tampa Bay Buccaneers              7.1  ████████░░░░░░░░░░░░  38.3%     38.2%      0.0%
   Washington Commanders             7.9  ███░░░░░░░░░░░░░░░░░  16.9%     15.6%      0.0%
   Green Bay Packers                 8.9  ██░░░░░░░░░░░░░░░░░░  11.0%      0.2%      0.0%
-  Atlanta Falcons                   5.9  █░░░░░░░░░░░░░░░░░░░   6.6%      6.6%      0.0%
+  Atlanta Falcons                   5.9  █░░░░░░░░░░░░░░░░░░░   6.8%      6.7%      0.0%
   Dallas Cowboys                    7.0  █░░░░░░░░░░░░░░░░░░░   5.8%      5.3%      0.0%
-  New Orleans Saints                5.8  █░░░░░░░░░░░░░░░░░░░   5.6%      5.6%      0.0%
+  New Orleans Saints                5.8  █░░░░░░░░░░░░░░░░░░░   5.7%      5.7%      0.0%
   Philadelphia Eagles               6.3  ░░░░░░░░░░░░░░░░░░░░   1.8%      1.8%      0.0%
   Arizona Cardinals                 5.5  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
 

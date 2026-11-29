@@ -1,6 +1,6 @@
 # Serie A: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-28 17:39 UTC_
+_Actualizado automáticamente: 2026-11-29 17:59 UTC_
 
 ## Pronósticos de los próximos partidos
 

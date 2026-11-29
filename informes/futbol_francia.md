@@ -1,20 +1,15 @@
 # Ligue 1: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-28 17:39 UTC_
+_Actualizado automáticamente: 2026-11-29 17:59 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(6 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-11-28 Angers vs Lens                                   22%   25%   53%    55%   56%  1-1
-  2026-11-28 Le Mans vs Lille                                 19%   24%   56%    54%   54%  1-1
-  2026-11-28 Nice vs Troyes                                   51%   26%   23%    52%   55%  1-1
-  2026-11-28 Le Havre vs Strasbourg                           32%   27%   41%    54%   58%  1-1
-  2026-11-28 Paris SG vs Lorient                              69%   19%   11%    59%   51%  2-0
   2026-11-29 Auxerre vs Marseille                             31%   27%   43%    54%   58%  1-1
   2026-11-29 Toulouse vs Rennes                               38%   27%   35%    55%   59%  1-1
   2026-11-29 Lyon vs Monaco                                   45%   27%   28%    52%   56%  1-1
@@ -25,6 +20,11 @@ Pronósticos de los próximos 15 partidos
   2026-12-05 Marseille vs Nice                                56%   24%   20%    58%   57%  1-1
   2026-12-05 Rennes vs Brest                                  51%   25%   24%    56%   58%  1-1
   2026-12-05 Toulouse vs Paris SG                             21%   25%   54%    56%   56%  1-1
+  2026-12-05 Strasbourg vs Lorient                            48%   26%   25%    52%   55%  1-1
+  2026-12-05 Paris FC vs Le Mans                              59%   23%   18%    56%   54%  1-1
+  2026-12-12 Nice vs Lens                                     29%   26%   45%    54%   58%  1-1
+  2026-12-12 Paris SG vs Paris FC                             68%   20%   12%    60%   52%  2-0
+  2026-12-12 Angers vs Strasbourg                             28%   26%   46%    54%   57%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

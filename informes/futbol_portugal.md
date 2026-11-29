@@ -1,19 +1,15 @@
 # Primeira Liga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-28 17:39 UTC_
+_Actualizado automáticamente: 2026-11-29 17:59 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(2 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(6 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-11-28 Moreirense vs Santa Clara                        35%   30%   35%    41%   48%  1-1
-  2026-11-28 Arouca vs Rio Ave                                48%   27%   24%    48%   52%  1-1
-  2026-11-28 Academico Viseu vs Alverca                       45%   28%   27%    47%   52%  1-1
-  2026-11-28 Guimaraes vs Estrela                             47%   28%   25%    47%   52%  1-1
   2026-11-29 Gil Vicente vs Estoril                           49%   28%   24%    47%   51%  1-1
   2026-11-29 Porto vs Sp Lisbon                               39%   29%   32%    46%   52%  1-1
   2026-11-30 Casa Pia vs Sp Braga                             18%   26%   56%    47%   48%  0-1
@@ -25,6 +21,10 @@ Pronósticos de los próximos 15 partidos
   2026-12-06 Nacional vs Benfica                               9%   18%   72%    58%   47%  0-2
   2026-12-06 Estoril vs Guimaraes                             35%   29%   36%    47%   53%  1-1
   2026-12-06 Rio Ave vs Casa Pia                              45%   28%   26%    46%   51%  1-1
+  2026-12-06 Sp Braga vs Arouca                               55%   26%   19%    48%   49%  1-1
+  2026-12-06 Famalicao vs Academico Viseu                     47%   28%   25%    46%   51%  1-1
+  2026-12-13 Maritimo vs Rio Ave                              38%   28%   34%    49%   54%  1-1
+  2026-12-13 Academico Viseu vs Arouca                        39%   29%   32%    47%   52%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
