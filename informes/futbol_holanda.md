@@ -1,30 +1,28 @@
 # Eredivisie: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-11-29 17:59 UTC_
+_Actualizado automáticamente: 2026-11-30 22:43 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(4 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
-
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-11-29 Den Haag vs Utrecht                              21%   22%   57%    66%   64%  1-1
-  2026-11-29 For Sittard vs Heerenveen                        33%   25%   42%    62%   64%  1-1
-  2026-11-29 Feyenoord vs Ajax                                48%   24%   28%    64%   65%  1-1
-  2026-11-29 Zwolle vs AZ Alkmaar                             24%   24%   52%    62%   62%  1-1
-  2026-11-29 Nijmegen vs Twente                               35%   25%   40%    62%   65%  1-1
   2026-12-04 Telstar vs Groningen                             39%   25%   37%    64%   66%  1-1
-  2026-12-05 Willem II vs Feyenoord                           10%   16%   73%    70%   58%  0-2
-  2026-12-05 Sparta Rotterdam vs Nijmegen                     32%   24%   44%    64%   66%  1-1
+  2026-12-05 Willem II vs Feyenoord                           11%   16%   73%    70%   58%  0-2
+  2026-12-05 Sparta Rotterdam vs Nijmegen                     32%   25%   44%    63%   65%  1-1
   2026-12-05 AZ Alkmaar vs PSV Eindhoven                      27%   24%   49%    65%   65%  1-1
   2026-12-05 For Sittard vs Zwolle                            43%   25%   32%    61%   64%  1-1
-  2026-12-06 Heerenveen vs Cambuur                            61%   21%   18%    68%   64%  2-1
-  2026-12-06 Ajax vs Utrecht                                  53%   23%   24%    65%   65%  1-1
+  2026-12-06 Heerenveen vs Cambuur                            61%   21%   18%    68%   63%  2-1
+  2026-12-06 Ajax vs Utrecht                                  53%   23%   24%    66%   65%  1-1
   2026-12-06 Go Ahead Eagles vs Twente                        28%   24%   47%    63%   64%  1-1
-  2026-12-06 Den Haag vs Excelsior                            31%   25%   44%    61%   63%  1-1
-  2026-12-12 Utrecht vs For Sittard                           53%   23%   24%    65%   64%  1-1
+  2026-12-06 Den Haag vs Excelsior                            32%   25%   43%    61%   64%  1-1
+  2026-12-12 Utrecht vs For Sittard                           53%   23%   24%    65%   65%  1-1
+  2026-12-12 Heerenveen vs Go Ahead Eagles                    47%   24%   29%    64%   65%  1-1
+  2026-12-12 Zwolle vs Excelsior                              43%   25%   32%    60%   63%  1-1
+  2026-12-13 PSV Eindhoven vs Telstar                         74%   15%   10%    73%   60%  2-1
+  2026-12-13 Groningen vs Feyenoord                           25%   23%   51%    66%   65%  1-1
+  2026-12-13 Willem II vs Den Haag                            39%   25%   35%    62%   64%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
@@ -36,24 +34,24 @@ Clasificación general
 ═════════════════════
   #  Equipo            PJ   G   E   P   GF   GC   DG  Pts   PPP  Forma
 ───────────────────────────────────────────────────────────────────────
-  1  PSV Eindhoven     13   9   2   2   44   16  +28   29  2.23  PEGGG
-  2  Ajax              13   8   4   1   35   15  +20   28  2.15  GGGEG
-  3  Twente            13   8   3   2   32   13  +19   27  2.08  PGGEG
-  4  AZ Alkmaar        13   8   2   3   29   17  +12   26  2.00  EPPGG
-  5  Feyenoord         13   7   4   2   38   20  +18   25  1.92  GEEPP
-  6  Heerenveen        13   7   3   3   27   17  +10   24  1.85  GGGGG
-  7  For Sittard       13   6   5   2   21   20   +1   23  1.77  EGEEG
-  8  Cambuur           13   5   3   5   28   29   -1   18  1.38  EGGPG
-  9  Go Ahead Eagles   13   4   5   4   24   28   -4   17  1.31  PGPGP
- 10  Groningen         13   4   3   6   30   31   -1   15  1.15  PEPPP
- 11  Zwolle            13   4   3   6   16   25   -9   15  1.15  GEGEG
- 12  Nijmegen          13   3   5   5   21   25   -4   14  1.08  EEPGP
- 13  Excelsior         13   4   2   7   19   31  -12   14  1.08  PPPPG
- 14  Sparta Rotterdam  13   3   3   7   22   34  -12   12  0.92  GPGPP
- 15  Utrecht           13   3   3   7   23   37  -14   12  0.92  GEPPP
- 16  Telstar           13   2   4   7   19   28   -9   10  0.77  PPGEP
- 17  Den Haag          13   2   3   8   16   28  -12    9  0.69  GPPGP
- 18  Willem II         13   0   3  10   12   42  -30    3  0.23  PPPEP
+  1  PSV Eindhoven     14  10   2   2   48   16  +32   32  2.29  EGGGG
+  2  Twente            14   9   3   2   33   13  +20   30  2.14  GGEGG
+  3  Ajax              14   8   5   1   36   16  +20   29  2.07  GGEGE
+  4  AZ Alkmaar        14   8   3   3   30   18  +12   27  1.93  PPGGE
+  5  Heerenveen        14   8   3   3   29   18  +11   27  1.93  GGGGG
+  6  Feyenoord         14   7   5   2   39   21  +18   26  1.86  EEPPE
+  7  For Sittard       14   6   5   3   22   22   +0   23  1.64  GEEGP
+  8  Cambuur           14   5   4   5   30   31   -1   19  1.36  GGPGE
+  9  Go Ahead Eagles   14   4   5   5   24   32   -8   17  1.21  GPGPP
+ 10  Excelsior         14   5   2   7   20   31  -11   17  1.21  PPPGG
+ 11  Groningen         14   4   4   6   31   32   -1   16  1.14  EPPPE
+ 12  Zwolle            14   4   4   6   17   26   -9   16  1.14  EGEGE
+ 13  Utrecht           14   4   3   7   27   40  -13   15  1.07  EPPPG
+ 14  Nijmegen          14   3   5   6   21   26   -5   14  1.00  EPGPP
+ 15  Sparta Rotterdam  14   3   4   7   24   36  -12   13  0.93  PGPPE
+ 16  Telstar           14   2   4   8   19   29  -10   10  0.71  PGEPP
+ 17  Den Haag          14   2   3   9   19   32  -13    9  0.64  PPGPP
+ 18  Willem II         14   0   4  10   13   43  -30    4  0.29  PPEPE
 ```
 
 ## Ranking de fuerza
@@ -65,22 +63,22 @@ Ranking de fuerza
   DG esp.: diferencia de goles esperada por partido contra un rival medio en campo neutral.
 
    #  Equipo              Elo  Ataque  Defensa  DG esp.  Tendencia Elo
-   1  PSV Eindhoven      1732    1.49     0.82    +1.17  ▁▂▅▇█▆▇▄▃▄▆█
-   2  Ajax               1639    1.23     0.78    +0.77  ▁▃▁▃▄▄▃▅▆▇▇█
-   3  Twente             1638    1.29     0.69    +1.06  ▁▃▃▃▄▆▅▄▆███
-   4  Feyenoord          1621    1.31     0.80    +0.88  ▁▂▂▄▅▆▇██▇▆▄
-   5  Heerenveen         1583    1.10     0.88    +0.39  ▄▂▂▁▁▃▂▃▄▅▇█
-   6  AZ Alkmaar         1578    1.15     0.76    +0.68  ▁▄▆█▇█▆▆▂▁▂▅
-   7  Nijmegen           1536    1.14     0.88    +0.46  ▇█▆▅▃▂▃▂▂▁▂▁
-   8  Cambuur            1507    1.07     1.12    -0.08  ▄▂▁▁▃▃▄▅▆█▇█
-   9  For Sittard        1496    0.88     1.04    -0.27  ▃▁▃▅▂▄▄▅▆▇▆█
-  10  Groningen          1495    1.14     0.96    +0.33  ▇▆▄▄▄▅█▆▆▄▃▁
-  11  Utrecht            1492    1.04     1.06    -0.03  ▇▇▅▄▆▄▆█▇▅▃▁
-  12  Go Ahead Eagles    1465    1.02     1.03    -0.02  ▆█▆▆▆▇▆▂▄▁▃▁
-  13  Excelsior          1450    0.81     1.01    -0.34  ▅▆██▇▇▆▄▄▂▁▂
-  14  Den Haag           1447    0.79     1.17    -0.66  █▅▆▃▂▁▂▆▃▁▄▂
-  15  Zwolle             1441    0.79     1.12    -0.58  ▄▆▅▅▄▂▁▄▄▅▆█
-  16  Telstar            1439    0.92     1.11    -0.33  █▅▅▄▄▄▃▂▁▄▄▁
-  17  Sparta Rotterdam   1412    0.90     1.15    -0.43  ██▇▆▅▂▃▄▃▆▄▁
-  18  Willem II          1387    0.60     1.40    -1.39  ██▆▇▆▅▄▃▂▁▁▁
+   1  PSV Eindhoven      1737    1.49     0.84    +1.13  ▁▄▆▇▄▅▃▂▃▅▇█
+   2  Twente             1646    1.28     0.67    +1.05  ▁▁▂▃▄▄▂▄▇▆▇█
+   3  Ajax               1640    1.23     0.77    +0.78  ▂▁▃▄▃▃▅▆▇▇██
+   4  Feyenoord          1620    1.30     0.80    +0.86  ▂▁▃▅▆▇██▇▅▄▃
+   5  Heerenveen         1592    1.10     0.87    +0.40  ▂▂▁▁▂▂▃▄▅▆▇█
+   6  AZ Alkmaar         1575    1.14     0.76    +0.65  ▄▆█▇█▆▆▂▁▂▅▅
+   7  Nijmegen           1527    1.13     0.87    +0.44  █▆▆▄▃▄▃▃▂▃▂▁
+   8  Cambuur            1503    1.04     1.12    -0.14  ▂▁▁▃▃▄▅▆█▇██
+   9  Utrecht            1502    1.05     1.09    -0.08  ▇▅▄▆▄▆█▇▅▃▁▃
+  10  Groningen          1490    1.14     0.96    +0.30  ▆▄▄▄▅█▆▆▄▃▂▁
+  11  For Sittard        1487    0.88     1.04    -0.29  ▁▃▅▂▄▄▅▆▇▆█▇
+  12  Go Ahead Eagles    1460    1.04     1.03    +0.01  █▆▇▆▇▆▃▄▂▄▂▁
+  13  Excelsior          1458    0.80     0.99    -0.32  ▆██▇▇▆▄▄▂▁▂▃
+  14  Zwolle             1443    0.79     1.11    -0.56  ▆▅▅▃▂▁▃▄▅▅██
+  15  Den Haag           1437    0.86     1.19    -0.56  ▇█▅▃▃▃▇▅▂▆▄▁
+  16  Telstar            1431    0.90     1.10    -0.35  █▇▆▇▆▆▄▃▆▇▃▁
+  17  Sparta Rotterdam   1416    0.90     1.13    -0.40  █▇▆▅▂▃▄▃▆▄▁▂
+  18  Willem II          1391    0.61     1.38    -1.34  █▆▇▆▅▄▃▂▁▁▁▁
 ```
