@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-11-30 22:43 UTC_
+_Actualizado automáticamente: 2026-12-02 07:02 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -11,19 +11,19 @@ Validación histórica del modelo (sin mirar el futuro)
   Brier, log-loss y RPS: menor es mejor. RPS es la métrica estándar para 1X2.
 
                                Partidos  Acierto   Brier  LogLoss     RPS
-  Modelo Poisson                    138    55.1%   0.572    0.968   0.197
-  Referencia (frecuencias)          138    41.3%   0.663    1.091   0.238
-  Modelo (partidos c/cuotas)        138    55.1%   0.572    0.968   0.197
-  Mercado de apuestas               138    55.1%   0.552    0.938   0.190
+  Modelo Poisson                    139    54.7%   0.574    0.970   0.196
+  Referencia (frecuencias)          139    41.0%   0.664    1.093   0.238
+  Modelo (partidos c/cuotas)        139    54.7%   0.574    0.970   0.196
+  Mercado de apuestas               139    54.7%   0.553    0.940   0.190
 
-  Acierto en más/menos de 2.5 goles: 60.9% (138 partidos)
+  Acierto en más/menos de 2.5 goles: 61.2% (139 partidos)
 
 ── Calibración (¿lo que el modelo dice 60% ocurre ~60%?) ───────
   Predicho  0-10 %  media   7.7%  →  real  10.0%  (10)
   Predicho 10-20 %  media  16.1%  →  real   4.7%  (43)
-  Predicho 20-30 %  media  26.1%  →  real  26.6%  (192)
+  Predicho 20-30 %  media  26.1%  →  real  26.8%  (194)
   Predicho 30-40 %  media  35.0%  →  real  35.8%  (53)
-  Predicho 40-50 %  media  45.3%  →  real  43.9%  (57)
+  Predicho 40-50 %  media  45.3%  →  real  43.1%  (58)
   Predicho 50-60 %  media  54.0%  →  real  60.6%  (33)
   Predicho 60-70 %  media  63.2%  →  real  58.3%  (12)
   Predicho 70-80 %  media  73.2%  →  real  91.7%  (12)
@@ -67,20 +67,20 @@ Validación histórica del modelo (sin mirar el futuro)
   Brier, log-loss y RPS: menor es mejor. RPS es la métrica estándar para 1X2.
 
                                Partidos  Acierto   Brier  LogLoss     RPS
-  Modelo Poisson                    128    60.2%   0.540    0.922   0.194
-  Referencia (frecuencias)          128    48.4%   0.634    1.047   0.240
-  Modelo (partidos c/cuotas)        128    60.2%   0.540    0.922   0.194
-  Mercado de apuestas               128    63.3%   0.510    0.881   0.182
+  Modelo Poisson                    130    60.8%   0.537    0.918   0.193
+  Referencia (frecuencias)          130    47.7%   0.634    1.047   0.241
+  Modelo (partidos c/cuotas)        130    60.8%   0.537    0.918   0.193
+  Mercado de apuestas               130    63.8%   0.507    0.877   0.181
 
-  Acierto en más/menos de 2.5 goles: 45.3% (128 partidos)
+  Acierto en más/menos de 2.5 goles: 45.4% (130 partidos)
 
 ── Calibración (¿lo que el modelo dice 60% ocurre ~60%?) ───────
   Predicho  0-10 %  media   8.0%  →  real   0.0%  (4)
   Predicho 10-20 %  media  16.3%  →  real  11.1%  (45)
-  Predicho 20-30 %  media  26.5%  →  real  17.8%  (157)
+  Predicho 20-30 %  media  26.4%  →  real  17.4%  (161)
   Predicho 30-40 %  media  33.8%  →  real  37.2%  (78)
-  Predicho 40-50 %  media  44.9%  →  real  52.2%  (46)
-  Predicho 50-60 %  media  55.3%  →  real  70.3%  (37)
+  Predicho 40-50 %  media  45.0%  →  real  53.2%  (47)
+  Predicho 50-60 %  media  55.2%  →  real  71.1%  (38)
   Predicho 60-70 %  media  64.1%  →  real  92.3%  (13)
   Predicho 70-80 %  media  74.3%  →  real 100.0%  (4)
 ```
@@ -146,20 +146,20 @@ Validación histórica del modelo (sin mirar el futuro)
 ```
 Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ══════════════════════════════════════════════════════════════════
-  Partidos evaluados: 177
-  Acierto ganador (combinado)        ██████████████░░░░░░  68.4%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  63.3%
-  Acierto ganador (solo ratings)     ████████████░░░░░░░░  61.0%
-  Acierto del favorito del mercado   ██████████████░░░░░░  68.9%
-  Brier score: 0.207 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.601
-  Error medio del margen: 9.37 pts · del total: 11.38 pts
+  Partidos evaluados: 178
+  Acierto ganador (combinado)        ██████████████░░░░░░  68.0%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.9%
+  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.7%
+  Acierto del favorito del mercado   ██████████████░░░░░░  68.5%
+  Brier score: 0.208 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.604
+  Error medio del margen: 9.45 pts · del total: 11.38 pts
 
 ── Frente a las casas de apuestas ──────────────────────────────
-  Error medio del margen: modelo 9.37 pts vs mercado 9.27 pts
-  Acierto contra el spread           ███████████░░░░░░░░░  53.5%  (170)
+  Error medio del margen: modelo 9.45 pts vs mercado 9.34 pts
+  Acierto contra el spread           ███████████░░░░░░░░░  53.2%  (171)
   ATS con diferencia ≥3 pts          ██████████░░░░░░░░░░  52.5%  (40)
-  Error medio del total: modelo 11.38 vs mercado 10.42
-  Acierto over/under                 ████████░░░░░░░░░░░░  42.4%  (177)
+  Error medio del total: modelo 11.38 vs mercado 10.44
+  Acierto over/under                 █████████░░░░░░░░░░░  42.7%  (178)
   Para ganar apostando a -110 hace falta acertar más del 52.4% contra el spread.
 ```
 
@@ -168,12 +168,12 @@ Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ```
 Validación del modelo en 2026-27 (día a día, sin datos futuros)
 ═══════════════════════════════════════════════════════════════
-  Partidos evaluados: 296
-  Acierto ganador (combinado)        █████████████░░░░░░░  66.6%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  63.9%
-  Acierto ganador (solo ratings)     █████████████░░░░░░░  65.5%
-  Gana siempre el local              ██████████░░░░░░░░░░  51.4%
-  Brier score: 0.206 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.221 · log-loss 0.598
-  Error medio del margen: 11.11 pts · del total: 15.07 pts
+  Partidos evaluados: 303
+  Acierto ganador (combinado)        █████████████░░░░░░░  66.7%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  64.0%
+  Acierto ganador (solo ratings)     █████████████░░░░░░░  66.0%
+  Gana siempre el local              ██████████░░░░░░░░░░  51.5%
+  Brier score: 0.207 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.221 · log-loss 0.602
+  Error medio del margen: 11.10 pts · del total: 15.06 pts
   La base no tiene líneas de apuestas de la NBA, así que no hay comparación con el mercado.
 ```
