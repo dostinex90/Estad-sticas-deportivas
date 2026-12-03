@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-02 07:02 UTC_
+_Actualizado automáticamente: 2026-12-03 11:43 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -8,24 +8,26 @@ _Actualizado automáticamente: 2026-12-02 07:02 UTC_
 Pronósticos semana 13 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  KC @ LA     2026-12-03         57.4%      -2.3      +2.5   +4.8   41.4     42.5   +0.0
+  KC @ LA     2026-12-03         58.9%      -2.8      +1.5   +4.3   41.4     42.5   +0.5
   PHI @ ARI   2026-12-06         47.1%      +0.9      +4.5   +3.6   43.0     38.5   +0.0
-  DET @ ATL   2026-12-06         29.9%      +6.5      +5.5   -1.0   51.7     54.5   +0.0
-  JAX @ CHI   2026-12-06         49.6%      +0.1      -3.5   -3.6   49.2     46.5   +0.0
-  CIN @ CLE   2026-12-06         20.5%     +10.1      +6.5   -3.6   44.7     42.5   +0.0
+  DET @ ATL   2026-12-06         29.9%      +6.5      +4.5   -2.0   51.7     54.5   +0.0
+  JAX @ CHI   2026-12-06         49.6%      +0.1      -3.0   -3.1   49.2     45.5   +0.0
+  CIN @ CLE   2026-12-06         20.5%     +10.1      +7.0   -3.1   44.7     42.5   +0.0
   MIA @ DEN   2026-12-06         88.4%     -14.7     -16.5   -1.8   39.5     36.5   +0.0
-  CAR @ MIN   2026-12-06         65.4%      -4.9      -6.5   -1.6   42.1     43.5   +0.0
+  CAR @ MIN   2026-12-06         65.4%      -4.9      -7.0   -2.1   42.1     44.5   +0.0
   BUF @ NE    2026-12-06         24.5%      +8.5      +9.5   +1.0   49.4     42.5   +0.0
-  GB @ NO     2026-12-06         26.8%      +7.6      +6.5   -1.1   43.0     43.5   +0.0
-  SF @ NYG    2026-12-06         32.9%      +5.4      +6.5   +1.1   49.3     45.5   +0.0
-  HOU @ PIT   2026-12-06         38.7%      +3.5      +2.5   -1.0   42.6     39.5   +0.0
-  LAC @ TB    2026-12-06         82.8%     -11.6      -7.0   +4.6   42.3     40.5   +0.0
-  WAS @ TEN   2026-12-06         33.0%      +5.4      +4.5   -0.9   47.4     45.5   +0.0
+  GB @ NO     2026-12-06         26.8%      +7.6      +5.5   -2.1   43.0     43.5   +0.0
+  SF @ NYG    2026-12-06         32.9%      +5.4      +6.5   +1.1   49.3     46.5   +0.0
+  HOU @ PIT   2026-12-06         38.7%      +3.5      +2.5   -1.0   42.6     38.5   +0.0
+  LAC @ TB    2026-12-06         82.8%     -11.6      -6.5   +5.1   42.3     40.5   +0.0
+  WAS @ TEN   2026-12-06         33.0%      +5.4      +3.5   -1.9   47.4     44.5   +0.0
   DAL @ SEA   2026-12-07         68.3%      -5.8      -6.5   -0.7   52.7     51.5   +0.0
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
   Bajas = puntos que gana (+) o pierde (−) el local por los lesionados de ambos equipos (parte oficial).
+    KC @ LA      bajas LA: Coleman Shelton (C) -0.2
+    KC @ LA      bajas KC: Jalen Royals (WR) -0.2, Jaylon Moore (T) -0.2
 ```
 
 ## Probabilidades de playoffs
@@ -39,8 +41,8 @@ Simulación de la temporada 2026 (5000 simulaciones, 93 partidos pendientes)
   Buffalo Bills                    14.4  ████████████████████ 100.0%     99.8%     77.7%
   Jacksonville Jaguars             12.1  ████████████████████  99.1%     96.4%      6.3%
   Cincinnati Bengals               12.2  ████████████████████  98.7%     87.9%      6.8%
-  Denver Broncos                   11.9  ████████████████████  98.5%     56.5%      6.3%
-  Kansas City Chiefs               11.5  ████████████████████  97.7%     43.4%      2.9%
+  Denver Broncos                   11.9  ████████████████████  98.5%     56.9%      6.3%
+  Kansas City Chiefs               11.5  ████████████████████  97.6%     43.0%      2.8%
   Pittsburgh Steelers              10.2  ████████████████░░░░  80.2%      9.9%      0.1%
   New England Patriots              9.0  ████████████░░░░░░░░  59.7%      0.2%      0.0%
   Houston Texans                    8.5  ████████░░░░░░░░░░░░  40.6%      3.6%      0.0%
@@ -56,13 +58,13 @@ Simulación de la temporada 2026 (5000 simulaciones, 93 partidos pendientes)
 ── NFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
   San Francisco 49ers              14.3  ████████████████████ 100.0%     99.1%     86.8%
-  Chicago Bears                    12.5  ███████████████████░  96.0%     41.1%      5.6%
+  Chicago Bears                    12.5  ███████████████████░  96.0%     41.1%      5.5%
   Minnesota Vikings                11.7  ███████████████████░  94.8%     30.6%      3.6%
   Detroit Lions                    11.8  ███████████████████░  92.6%     28.1%      3.3%
   Carolina Panthers                 8.9  █████████████████░░░  86.6%     86.6%      0.0%
   New York Giants                  10.2  █████████████████░░░  85.4%     84.8%      0.5%
-  Los Angeles Rams                 10.4  ███████████░░░░░░░░░  56.1%      0.8%      0.3%
-  Seattle Seahawks                  9.6  ████████░░░░░░░░░░░░  41.0%      0.1%      0.0%
+  Los Angeles Rams                 10.4  ███████████░░░░░░░░░  56.3%      0.9%      0.3%
+  Seattle Seahawks                  9.6  ████████░░░░░░░░░░░░  40.9%      0.1%      0.0%
   Washington Commanders             8.3  ███░░░░░░░░░░░░░░░░░  15.7%     12.7%      0.0%
   Green Bay Packers                 9.1  ███░░░░░░░░░░░░░░░░░  14.9%      0.2%      0.0%
   Tampa Bay Buccaneers              6.5  ██░░░░░░░░░░░░░░░░░░   9.2%      9.1%      0.0%
