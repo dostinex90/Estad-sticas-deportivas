@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-12-03 11:43 UTC_
+_Actualizado automáticamente: 2026-12-04 18:06 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -39,19 +39,19 @@ Validación histórica del modelo (sin mirar el futuro)
   Brier, log-loss y RPS: menor es mejor. RPS es la métrica estándar para 1X2.
 
                                Partidos  Acierto   Brier  LogLoss     RPS
-  Modelo Poisson                    129    45.7%   0.622    1.034   0.211
-  Referencia (frecuencias)          129    43.4%   0.653    1.080   0.226
-  Modelo (partidos c/cuotas)        129    45.7%   0.622    1.034   0.211
-  Mercado de apuestas               129    48.8%   0.614    1.024   0.207
+  Modelo Poisson                    130    45.4%   0.623    1.036   0.211
+  Referencia (frecuencias)          130    43.1%   0.655    1.081   0.225
+  Modelo (partidos c/cuotas)        130    45.4%   0.623    1.036   0.211
+  Mercado de apuestas               130    48.5%   0.617    1.027   0.207
 
-  Acierto en más/menos de 2.5 goles: 50.4% (129 partidos)
+  Acierto en más/menos de 2.5 goles: 50.8% (130 partidos)
 
 ── Calibración (¿lo que el modelo dice 60% ocurre ~60%?) ───────
   Predicho  0-10 %  media   7.7%  →  real   0.0%  (4)
   Predicho 10-20 %  media  16.5%  →  real  16.0%  (25)
-  Predicho 20-30 %  media  26.0%  →  real  27.4%  (186)
-  Predicho 30-40 %  media  35.2%  →  real  33.8%  (71)
-  Predicho 40-50 %  media  45.3%  →  real  41.7%  (60)
+  Predicho 20-30 %  media  26.0%  →  real  27.8%  (187)
+  Predicho 30-40 %  media  35.1%  →  real  33.3%  (72)
+  Predicho 40-50 %  media  45.2%  →  real  41.0%  (61)
   Predicho 50-60 %  media  54.5%  →  real  53.8%  (26)
   Predicho 60-70 %  media  62.9%  →  real  63.6%  (11)
   Predicho 70-80 %  media  75.1%  →  real 100.0%  (3)
@@ -146,20 +146,20 @@ Validación histórica del modelo (sin mirar el futuro)
 ```
 Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ══════════════════════════════════════════════════════════════════
-  Partidos evaluados: 178
-  Acierto ganador (combinado)        ██████████████░░░░░░  68.0%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.9%
-  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.7%
-  Acierto del favorito del mercado   ██████████████░░░░░░  68.5%
-  Brier score: 0.208 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.604
-  Error medio del margen: 9.45 pts · del total: 11.38 pts
+  Partidos evaluados: 179
+  Acierto ganador (combinado)        ██████████████░░░░░░  67.6%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.6%
+  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.3%
+  Acierto del favorito del mercado   ██████████████░░░░░░  68.2%
+  Brier score: 0.209 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.605
+  Error medio del margen: 9.45 pts · del total: 11.40 pts
 
 ── Frente a las casas de apuestas ──────────────────────────────
   Error medio del margen: modelo 9.45 pts vs mercado 9.34 pts
-  Acierto contra el spread           ███████████░░░░░░░░░  53.2%  (171)
+  Acierto contra el spread           ███████████░░░░░░░░░  52.9%  (172)
   ATS con diferencia ≥3 pts          ██████████░░░░░░░░░░  52.5%  (40)
-  Error medio del total: modelo 11.38 vs mercado 10.44
-  Acierto over/under                 █████████░░░░░░░░░░░  42.7%  (178)
+  Error medio del total: modelo 11.40 vs mercado 10.48
+  Acierto over/under                 █████████░░░░░░░░░░░  43.0%  (179)
   Para ganar apostando a -110 hace falta acertar más del 52.4% contra el spread.
 ```
 
