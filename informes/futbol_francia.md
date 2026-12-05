@@ -1,6 +1,6 @@
 # Ligue 1: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-04 18:06 UTC_
+_Actualizado automáticamente: 2026-12-05 18:07 UTC_
 
 ## Pronósticos de los próximos partidos
 
