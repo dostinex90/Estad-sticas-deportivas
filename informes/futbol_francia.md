@@ -1,28 +1,30 @@
 # Ligue 1: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-05 18:07 UTC_
+_Actualizado automáticamente: 2026-12-06 18:00 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-05 Troyes vs Lyon                                   24%   26%   50%    52%   54%  1-1
-  2026-12-05 Monaco vs Angers                                 63%   22%   15%    57%   53%  2-0
-  2026-12-05 Lens vs Le Havre                                 64%   21%   15%    59%   55%  2-0
-  2026-12-05 Lille vs Auxerre                                 59%   24%   17%    53%   52%  1-1
-  2026-12-05 Marseille vs Nice                                56%   24%   21%    58%   57%  1-1
-  2026-12-05 Rennes vs Brest                                  52%   25%   23%    56%   58%  1-1
-  2026-12-05 Toulouse vs Paris SG                             21%   24%   55%    56%   56%  1-1
-  2026-12-05 Strasbourg vs Lorient                            50%   26%   24%    53%   56%  1-1
-  2026-12-05 Paris FC vs Le Mans                              58%   24%   18%    56%   54%  1-1
   2026-12-12 Nice vs Lens                                     29%   26%   45%    55%   59%  1-1
   2026-12-12 Paris SG vs Paris FC                             68%   20%   12%    60%   52%  2-0
   2026-12-12 Angers vs Strasbourg                             27%   26%   47%    55%   58%  1-1
   2026-12-12 Brest vs Troyes                                  54%   25%   21%    52%   54%  1-1
   2026-12-12 Le Havre vs Le Mans                              49%   26%   25%    54%   57%  1-1
   2026-12-12 Rennes vs Monaco                                 43%   26%   31%    56%   59%  1-1
+  2026-12-12 Lorient vs Lille                                 29%   28%   42%    47%   52%  1-1
+  2026-12-12 Auxerre vs Toulouse                              37%   28%   35%    51%   56%  1-1
+  2026-12-13 Lyon vs Marseille                                43%   27%   30%    54%   58%  1-1
+  2027-01-02 Le Mans vs Lyon                                  23%   25%   52%    55%   56%  1-1
+  2027-01-02 Brest vs Marseille                               34%   27%   39%    54%   58%  1-1
+  2027-01-02 Troyes vs Rennes                                 25%   26%   49%    55%   57%  1-1
+  2027-01-02 Toulouse vs Angers                               56%   24%   20%    54%   54%  1-1
+  2027-01-02 Monaco vs Nice                                   54%   25%   21%    55%   56%  1-1
+  2027-01-02 Paris FC vs Le Havre                             52%   26%   23%    53%   55%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

@@ -1,19 +1,15 @@
 # Eredivisie: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-05 18:07 UTC_
+_Actualizado automáticamente: 2026-12-06 18:00 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(5 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-05 Willem II vs Feyenoord                           11%   16%   73%    70%   58%  0-2
-  2026-12-05 Sparta Rotterdam vs Nijmegen                     32%   25%   44%    63%   65%  1-1
-  2026-12-05 AZ Alkmaar vs PSV Eindhoven                      27%   24%   49%    65%   65%  1-1
-  2026-12-05 For Sittard vs Zwolle                            43%   25%   32%    61%   64%  1-1
   2026-12-06 Heerenveen vs Cambuur                            61%   21%   18%    68%   63%  2-1
   2026-12-06 Ajax vs Utrecht                                  53%   23%   24%    66%   65%  1-1
   2026-12-06 Go Ahead Eagles vs Twente                        28%   24%   47%    63%   64%  1-1
@@ -25,6 +21,10 @@ Pronósticos de los próximos 15 partidos
   2026-12-13 Groningen vs Feyenoord                           25%   23%   51%    66%   65%  1-1
   2026-12-13 Willem II vs Den Haag                            39%   25%   35%    62%   64%  1-1
   2026-12-13 AZ Alkmaar vs Nijmegen                           47%   24%   29%    62%   64%  1-1
+  2026-12-13 Ajax vs Cambuur                                  72%   17%   12%    71%   60%  2-1
+  2026-12-18 Telstar vs Willem II                             61%   21%   18%    65%   61%  2-1
+  2026-12-19 Excelsior vs AZ Alkmaar                          24%   24%   52%    61%   61%  1-1
+  2026-12-19 For Sittard vs Sparta Rotterdam                  40%   25%   35%    63%   65%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

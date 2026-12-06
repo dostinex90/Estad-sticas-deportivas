@@ -1,28 +1,30 @@
 # Bundesliga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-05 18:07 UTC_
+_Actualizado automáticamente: 2026-12-06 18:00 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-05 Union Berlin vs Hamburg                          46%   25%   28%    59%   61%  1-1
-  2026-12-05 Schalke 04 vs Dortmund                           15%   21%   64%    61%   56%  0-2
-  2026-12-05 Leverkusen vs MGladbach                          68%   18%   14%    69%   61%  2-1
-  2026-12-05 Ein Frankfurt vs Werder Bremen                   55%   23%   23%    65%   63%  1-1
-  2026-12-05 RB Leipzig vs Mainz                              60%   21%   19%    67%   63%  2-1
-  2026-12-05 Elversberg vs Stuttgart                          25%   23%   52%    64%   64%  1-1
-  2026-12-05 Freiburg vs Hoffenheim                           45%   25%   30%    59%   62%  1-1
-  2026-12-05 Bayern Munich vs Paderborn                       90%    7%    3%    82%   48%  3-0
-  2026-12-05 Augsburg vs FC Koln                              56%   23%   22%    64%   63%  1-1
   2026-12-12 Paderborn vs Elversberg                          45%   25%   30%    61%   63%  1-1
   2026-12-12 Werder Bremen vs Leverkusen                      27%   24%   49%    64%   64%  1-1
   2026-12-12 Stuttgart vs Union Berlin                        65%   20%   15%    66%   60%  2-1
   2026-12-12 Dortmund vs Augsburg                             67%   19%   14%    66%   58%  2-1
   2026-12-12 Hamburg vs Schalke 04                            55%   23%   21%    60%   59%  1-1
   2026-12-12 Mainz vs Freiburg                                44%   25%   31%    59%   62%  1-1
+  2026-12-12 FC Koln vs RB Leipzig                            26%   24%   51%    64%   64%  1-1
+  2026-12-12 Hoffenheim vs Bayern Munich                      18%   21%   62%    67%   62%  1-2
+  2026-12-12 MGladbach vs Ein Frankfurt                       39%   25%   36%    63%   65%  1-1
+  2026-12-19 Schalke 04 vs MGladbach                          35%   25%   39%    60%   63%  1-1
+  2026-12-19 Bayern Munich vs Werder Bremen                   85%   10%    5%    79%   53%  3-0
+  2026-12-19 Elversberg vs Hamburg                            41%   25%   33%    60%   63%  1-1
+  2026-12-19 Leverkusen vs Ein Frankfurt                      61%   21%   18%    67%   63%  2-1
+  2026-12-19 Freiburg vs Stuttgart                            38%   25%   36%    61%   63%  1-1
+  2026-12-19 RB Leipzig vs Dortmund                           39%   25%   36%    61%   63%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
