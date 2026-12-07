@@ -1,28 +1,30 @@
 # Serie A: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-06 18:00 UTC_
+_Actualizado automáticamente: 2026-12-07 22:59 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-06 Genoa vs Torino                                  37%   30%   33%    41%   48%  1-1
-  2026-12-06 Juventus vs Udinese                              58%   26%   17%    46%   47%  1-0
-  2026-12-06 Frosinone vs Inter                               10%   18%   72%    61%   49%  0-2
-  2026-12-06 Bologna vs Roma                                  26%   29%   45%    43%   49%  1-1
-  2026-12-06 Fiorentina vs Cagliari                           44%   29%   27%    43%   49%  1-1
-  2026-12-06 Lazio vs Atalanta                                35%   29%   35%    45%   51%  1-1
-  2026-12-06 Milan vs Parma                                   57%   26%   17%    44%   45%  1-0
-  2026-12-06 Venezia vs Sassuolo                              34%   29%   37%    44%   51%  1-1
-  2026-12-06 Monza vs Como                                    17%   24%   59%    50%   49%  0-1
-  2026-12-06 Napoli vs Lecce                                  65%   23%   12%    48%   44%  1-0
   2026-12-13 Napoli vs Milan                                  44%   29%   27%    42%   48%  1-1
   2026-12-13 Como vs Bologna                                  46%   29%   24%    41%   46%  1-1
   2026-12-13 Udinese vs Frosinone                             44%   28%   28%    49%   54%  1-1
   2026-12-13 Lecce vs Sassuolo                                35%   30%   35%    43%   50%  1-1
   2026-12-13 Parma vs Fiorentina                              30%   30%   40%    41%   48%  1-1
+  2026-12-13 Cagliari vs Venezia                              43%   29%   28%    42%   49%  1-1
+  2026-12-13 Inter vs Torino                                  72%   19%    9%    55%   45%  2-0
+  2026-12-13 Juventus vs Monza                                68%   21%   11%    55%   47%  2-0
+  2026-12-13 Atalanta vs Genoa                                54%   27%   20%    46%   48%  1-1
+  2026-12-13 Lazio vs Roma                                    29%   29%   42%    45%   50%  1-1
+  2026-12-20 Milan vs Como                                    36%   30%   33%    41%   48%  1-1
+  2026-12-20 Sassuolo vs Parma                                39%   30%   31%    42%   49%  1-1
+  2026-12-20 Roma vs Juventus                                 39%   30%   32%    43%   50%  1-1
+  2026-12-20 Frosinone vs Lazio                               24%   27%   50%    50%   53%  1-1
+  2026-12-20 Atalanta vs Napoli                               30%   29%   40%    44%   50%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

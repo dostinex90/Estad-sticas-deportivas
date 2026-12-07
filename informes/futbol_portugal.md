@@ -1,30 +1,30 @@
 # Primeira Liga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-06 18:00 UTC_
+_Actualizado automáticamente: 2026-12-07 22:59 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-06 Sp Lisbon vs Maritimo                            83%   12%    5%    68%   43%  2-0
-  2026-12-06 Estrela vs Gil Vicente                           33%   29%   38%    45%   51%  1-1
-  2026-12-06 Alverca vs Moreirense                            41%   29%   30%    44%   51%  1-1
-  2026-12-06 Santa Clara vs Porto                             15%   25%   60%    46%   45%  0-1
-  2026-12-06 Nacional vs Benfica                               9%   18%   72%    58%   47%  0-2
-  2026-12-06 Estoril vs Guimaraes                             35%   29%   37%    47%   53%  1-1
-  2026-12-06 Rio Ave vs Casa Pia                              45%   28%   26%    46%   51%  1-1
-  2026-12-06 Sp Braga vs Arouca                               55%   26%   19%    47%   49%  1-1
-  2026-12-06 Famalicao vs Academico Viseu                     47%   28%   25%    46%   51%  1-1
   2026-12-13 Maritimo vs Rio Ave                              38%   28%   34%    48%   54%  1-1
   2026-12-13 Academico Viseu vs Arouca                        40%   29%   32%    46%   52%  1-1
   2026-12-13 Gil Vicente vs Sp Lisbon                         16%   24%   60%    50%   49%  0-1
   2026-12-13 Casa Pia vs Nacional                             38%   29%   33%    45%   51%  1-1
   2026-12-13 Guimaraes vs Alverca                             47%   28%   25%    46%   50%  1-1
   2026-12-13 Moreirense vs Famalicao                          31%   30%   40%    43%   50%  1-1
+  2026-12-13 Estoril vs Santa Clara                           35%   29%   35%    44%   51%  1-1
+  2026-12-13 Benfica vs Sp Braga                              60%   24%   16%    51%   49%  1-0
+  2026-12-13 Porto vs Estrela                                 77%   16%    7%    60%   43%  2-0
+  2026-12-20 Rio Ave vs Benfica                               10%   19%   71%    58%   47%  0-2
+  2026-12-20 Sp Braga vs Academico Viseu                      57%   25%   18%    49%   50%  1-1
+  2026-12-20 Sp Lisbon vs Estoril                             79%   14%    6%    65%   46%  2-0
+  2026-12-20 Estrela vs Maritimo                              46%   27%   26%    49%   53%  1-1
+  2026-12-20 Famalicao vs Porto                               18%   26%   56%    46%   48%  0-1
+  2026-12-20 Alverca vs Gil Vicente                           33%   30%   37%    44%   50%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
