@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-08 21:29 UTC_
+_Actualizado automáticamente: 2026-12-10 00:12 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -11,18 +11,18 @@ Pronósticos semana 14 — 2026
   MIN @ NE    2026-12-10         37.7%      +3.8      +4.5   +0.7   38.3     39.5   +0.0
   TB @ BAL    2026-12-13         47.0%      +0.9      -2.5   -3.4   45.8     43.5   +0.0
   NO @ CAR    2026-12-13         78.3%      -9.6      -5.5   +4.1   49.5     45.5   +0.0
-  KC @ CIN    2026-12-13         47.3%      +0.8      +2.5   +1.7   45.4     47.5   +0.0
-  ATL @ CLE   2026-12-13         48.5%      +0.5      -4.5   -5.0   39.4     35.5   +0.0
-  TEN @ DET   2026-12-13         87.4%     -14.0      -7.5   +6.5   52.3     54.5   +0.0
+  KC @ CIN    2026-12-13         47.3%      +0.8      +2.5   +1.7   45.4     46.5   +0.0
+  ATL @ CLE   2026-12-13         50.8%      -0.2      -3.5   -3.3   39.4     35.5   +0.0
+  TEN @ DET   2026-12-13         87.4%     -14.0      -9.5   +4.5   52.3     54.5   +0.0
   BUF @ GB    2026-12-13         37.6%      +3.9      +2.5   -1.4   49.0     49.5   +0.0
   LAC @ LV    2026-12-13         52.9%      -0.9      -3.0   -2.1   47.6     43.5   +0.0
-  CHI @ MIA   2026-12-13         11.4%     +14.8     +16.5   +1.7   44.2     43.5   +0.0
+  CHI @ MIA   2026-12-13         11.4%     +14.8     +15.5   +0.7   44.2     40.5   +0.0
   DEN @ NYJ   2026-12-13         32.1%      +5.7      +3.0   -2.7   44.0     42.5   +0.0
-  IND @ PHI   2026-12-13         62.4%      -3.9      -3.0   +0.9   46.8     41.5   +0.0
+  IND @ PHI   2026-12-13         62.4%      -3.9      -2.5   +1.4   46.8     41.5   +0.0
   NYG @ SEA   2026-12-13         75.5%      -8.5      -7.0   +1.5   41.0     40.5   +0.0
   LA @ SF     2026-12-13         64.1%      -4.4      -5.5   -1.1   47.9     46.5   +0.0
-  HOU @ WAS   2026-12-13         42.5%      +2.3      +2.5   +0.2   44.1     44.5   +0.0
-  PIT @ JAX   2026-12-14         79.0%      -9.9      -6.5   +3.4   41.9     39.5   +0.0
+  HOU @ WAS   2026-12-13         42.5%      +2.3      +3.0   +0.7   44.1     44.5   +0.0
+  PIT @ JAX   2026-12-14         79.0%      -9.9      -6.5   +3.4   41.9     38.5   +0.0
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
@@ -37,41 +37,41 @@ Simulación de la temporada 2026 (5000 simulaciones, 79 partidos pendientes)
 
 ── AFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
-  Buffalo Bills                    13.5  ████████████████████  99.9%     98.8%     53.9%
-  Kansas City Chiefs               12.3  ████████████████████  99.1%     53.6%     19.1%
-  Denver Broncos                   12.1  ████████████████████  98.9%     46.4%     19.1%
-  Jacksonville Jaguars             11.6  ████████████████████  98.4%     97.7%      5.6%
-  Cincinnati Bengals               11.1  ██████████████████░░  89.4%     51.4%      1.5%
-  Pittsburgh Steelers              10.9  ██████████████████░░  87.6%     38.4%      0.5%
-  New England Patriots              9.7  ███████████████░░░░░  75.5%      1.2%      0.2%
-  Cleveland Browns                  9.3  ████████░░░░░░░░░░░░  39.5%     10.2%      0.0%
-  Houston Texans                    7.9  ██░░░░░░░░░░░░░░░░░░  10.1%      2.3%      0.0%
-  Las Vegas Raiders                 7.2  ░░░░░░░░░░░░░░░░░░░░   1.3%      0.0%      0.0%
-  Baltimore Ravens                  6.0  ░░░░░░░░░░░░░░░░░░░░   0.3%      0.1%      0.0%
-  New York Jets                     5.5  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
+  Buffalo Bills                    13.5  ████████████████████  99.9%     99.1%     51.5%
+  Kansas City Chiefs               12.4  ████████████████████  99.4%     51.8%     20.4%
+  Denver Broncos                   12.3  ████████████████████  99.2%     48.2%     21.3%
+  Jacksonville Jaguars             11.6  ████████████████████  98.4%     97.7%      5.0%
+  Cincinnati Bengals               11.1  ██████████████████░░  90.6%     54.3%      1.4%
+  Pittsburgh Steelers              10.8  █████████████████░░░  87.0%     36.7%      0.3%
+  New England Patriots              9.6  ███████████████░░░░░  74.7%      0.9%      0.1%
+  Cleveland Browns                  9.2  ████████░░░░░░░░░░░░  38.1%      9.0%      0.0%
+  Houston Texans                    7.9  ██░░░░░░░░░░░░░░░░░░  11.1%      2.3%      0.0%
+  Las Vegas Raiders                 7.1  ░░░░░░░░░░░░░░░░░░░░   1.0%      0.0%      0.0%
+  Baltimore Ravens                  6.1  ░░░░░░░░░░░░░░░░░░░░   0.5%      0.1%      0.0%
+  New York Jets                     5.6  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Indianapolis Colts                4.8  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Tennessee Titans                  3.4  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Los Angeles Chargers              2.5  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
-  Miami Dolphins                    2.2  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
+  Miami Dolphins                    2.1  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
 
 ── NFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
   San Francisco 49ers              14.6  ████████████████████ 100.0%     99.9%     88.8%
-  Chicago Bears                    13.1  ████████████████████  98.5%     47.1%      6.3%
-  Minnesota Vikings                12.1  ████████████████████  98.0%     29.3%      3.1%
-  Detroit Lions                    12.0  ███████████████████░  94.2%     23.5%      1.8%
-  New York Giants                   9.7  ██████████████████░░  89.4%     89.3%      0.0%
-  Carolina Panthers                 8.5  █████████████████░░░  84.2%     84.2%      0.0%
-  Seattle Seahawks                 10.2  ████████████░░░░░░░░  60.9%      0.1%      0.0%
-  Los Angeles Rams                  9.6  ██████░░░░░░░░░░░░░░  31.1%      0.0%      0.0%
-  Green Bay Packers                 9.5  ███░░░░░░░░░░░░░░░░░  16.7%      0.2%      0.0%
-  Tampa Bay Buccaneers              6.7  ███░░░░░░░░░░░░░░░░░  12.8%     12.7%      0.0%
-  Washington Commanders             7.6  ██░░░░░░░░░░░░░░░░░░   9.1%      8.7%      0.0%
-  Atlanta Falcons                   5.3  ░░░░░░░░░░░░░░░░░░░░   2.2%      2.2%      0.0%
-  Dallas Cowboys                    6.6  ░░░░░░░░░░░░░░░░░░░░   1.6%      1.6%      0.0%
-  New Orleans Saints                5.0  ░░░░░░░░░░░░░░░░░░░░   1.0%      1.0%      0.0%
-  Philadelphia Eagles               5.8  ░░░░░░░░░░░░░░░░░░░░   0.4%      0.4%      0.0%
-  Arizona Cardinals                 5.6  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
+  Chicago Bears                    13.1  ████████████████████  98.3%     47.1%      6.3%
+  Minnesota Vikings                12.1  ████████████████████  97.9%     29.3%      3.1%
+  Detroit Lions                    12.0  ███████████████████░  94.0%     23.5%      1.8%
+  New York Giants                   9.9  ██████████████████░░  90.8%     90.7%      0.0%
+  Carolina Panthers                 8.5  █████████████████░░░  82.9%     82.9%      0.0%
+  Seattle Seahawks                 10.2  ████████████░░░░░░░░  60.5%      0.1%      0.0%
+  Los Angeles Rams                  9.6  ██████░░░░░░░░░░░░░░  30.9%      0.0%      0.0%
+  Green Bay Packers                 9.5  ████░░░░░░░░░░░░░░░░  17.6%      0.2%      0.0%
+  Tampa Bay Buccaneers              6.8  ███░░░░░░░░░░░░░░░░░  14.7%     14.6%      0.0%
+  Washington Commanders             7.6  ██░░░░░░░░░░░░░░░░░░   8.2%      7.8%      0.0%
+  Atlanta Falcons                   5.3  ░░░░░░░░░░░░░░░░░░░░   1.9%      1.9%      0.0%
+  Dallas Cowboys                    6.6  ░░░░░░░░░░░░░░░░░░░░   1.2%      1.2%      0.0%
+  New Orleans Saints                4.9  ░░░░░░░░░░░░░░░░░░░░   0.6%      0.6%      0.0%
+  Philadelphia Eagles               5.8  ░░░░░░░░░░░░░░░░░░░░   0.3%      0.3%      0.0%
+  Arizona Cardinals                 5.5  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
 
   Desempates simplificados (victorias, récord divisional, sorteo).
 ```
