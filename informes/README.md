@@ -1,6 +1,6 @@
 # Informes automáticos
 
-_Última actualización: 2026-12-10 00:12 UTC_
+_Última actualización: 2026-12-11 02:44 UTC_
 
 Una tarea de GitHub Actions actualiza cada día la base de datos con los partidos nuevos y regenera estos informes. No usa IA ni consume uso de Claude.
 

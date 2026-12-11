@@ -1,6 +1,6 @@
 # Bundesliga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-10 00:12 UTC_
+_Actualizado automáticamente: 2026-12-11 02:44 UTC_
 
 ## Pronósticos de los próximos partidos
 
