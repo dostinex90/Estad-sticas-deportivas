@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-12-12 02:36 UTC_
+_Actualizado automáticamente: 2026-12-13 01:17 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -169,12 +169,12 @@ Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ```
 Validación del modelo en 2026-27 (día a día, sin datos futuros)
 ═══════════════════════════════════════════════════════════════
-  Partidos evaluados: 355
-  Acierto ganador (combinado)        █████████████░░░░░░░  65.6%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.8%
-  Acierto ganador (solo ratings)     █████████████░░░░░░░  64.5%
-  Gana siempre el local              ██████████░░░░░░░░░░  51.0%
-  Brier score: 0.215 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.230 · log-loss 0.621
-  Error medio del margen: 11.17 pts · del total: 14.95 pts
+  Partidos evaluados: 356
+  Acierto ganador (combinado)        █████████████░░░░░░░  65.4%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.6%
+  Acierto ganador (solo ratings)     █████████████░░░░░░░  64.3%
+  Gana siempre el local              ██████████░░░░░░░░░░  51.1%
+  Brier score: 0.216 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.230 · log-loss 0.622
+  Error medio del margen: 11.17 pts · del total: 15.02 pts
   La base no tiene líneas de apuestas de la NBA, así que no hay comparación con el mercado.
 ```

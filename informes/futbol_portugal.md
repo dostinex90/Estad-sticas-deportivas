@@ -1,6 +1,6 @@
 # Primeira Liga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-12 02:36 UTC_
+_Actualizado automáticamente: 2026-12-13 01:17 UTC_
 
 ## Pronósticos de los próximos partidos
 
