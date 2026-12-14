@@ -1,16 +1,15 @@
 # Ligue 1: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-13 01:17 UTC_
+_Actualizado automáticamente: 2026-12-14 01:05 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(8 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-13 Lyon vs Marseille                                43%   27%   30%    54%   58%  1-1
   2027-01-02 Le Mans vs Lyon                                  22%   25%   53%    55%   56%  1-1
   2027-01-02 Brest vs Marseille                               33%   27%   40%    54%   58%  1-1
   2027-01-02 Troyes vs Rennes                                 25%   26%   49%    55%   58%  1-1
@@ -25,6 +24,7 @@ Pronósticos de los próximos 15 partidos
   2027-01-16 Paris FC vs Toulouse                             43%   28%   29%    50%   55%  1-1
   2027-01-16 Rennes vs Lens                                   39%   26%   35%    57%   61%  1-1
   2027-01-16 Nice vs Le Havre                                 48%   26%   26%    53%   56%  1-1
+  2027-01-16 Auxerre vs Troyes                                50%   26%   24%    51%   54%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

@@ -1,20 +1,15 @@
 # Eredivisie: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-13 01:17 UTC_
+_Actualizado automáticamente: 2026-12-14 01:05 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(4 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-13 PSV Eindhoven vs Telstar                         74%   16%   10%    73%   60%  2-1
-  2026-12-13 Groningen vs Feyenoord                           26%   23%   51%    65%   65%  1-1
-  2026-12-13 Willem II vs Den Haag                            41%   25%   34%    62%   64%  1-1
-  2026-12-13 AZ Alkmaar vs Nijmegen                           47%   25%   29%    62%   64%  1-1
-  2026-12-13 Ajax vs Cambuur                                  72%   16%   11%    72%   60%  2-1
   2026-12-18 Telstar vs Willem II                             60%   21%   19%    65%   61%  2-1
   2026-12-19 Excelsior vs AZ Alkmaar                          24%   24%   52%    61%   61%  1-1
   2026-12-19 For Sittard vs Sparta Rotterdam                  40%   25%   35%    62%   64%  1-1
@@ -25,6 +20,11 @@ Pronósticos de los próximos 15 partidos
   2026-12-20 Go Ahead Eagles vs Ajax                          29%   24%   47%    64%   65%  1-1
   2026-12-20 PSV Eindhoven vs Zwolle                          77%   14%    9%    74%   58%  2-0
   2027-01-08 Twente vs For Sittard                            63%   21%   17%    65%   60%  2-1
+  2027-01-09 Sparta Rotterdam vs Excelsior                    46%   25%   29%    61%   63%  1-1
+  2027-01-09 Zwolle vs Utrecht                                32%   25%   43%    63%   65%  1-1
+  2027-01-09 Willem II vs Ajax                                14%   19%   68%    67%   59%  1-2
+  2027-01-09 AZ Alkmaar vs Heerenveen                         51%   24%   25%    62%   63%  1-1
+  2027-01-10 Nijmegen vs Cambuur                              66%   19%   15%    69%   62%  2-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

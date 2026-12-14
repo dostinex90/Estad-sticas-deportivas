@@ -1,28 +1,30 @@
 # LaLiga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-13 01:17 UTC_
+_Actualizado automáticamente: 2026-12-14 01:05 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-13 Espanol vs Celta                                 41%   29%   31%    46%   52%  1-1
-  2026-12-13 Malaga vs Barcelona                              11%   18%   71%    62%   51%  0-2
-  2026-12-13 Real Madrid vs Osasuna                           74%   17%    9%    61%   48%  2-0
-  2026-12-13 La Coruna vs Ath Bilbao                          36%   28%   36%    49%   55%  1-1
-  2026-12-13 Levante vs Alaves                                42%   28%   31%    49%   54%  1-1
-  2026-12-13 Elche vs Sevilla                                 42%   28%   30%    49%   54%  1-1
-  2026-12-13 Villarreal vs Vallecano                          57%   24%   19%    53%   53%  1-1
-  2026-12-13 Betis vs Santander                               66%   20%   14%    62%   56%  2-0
-  2026-12-13 Sociedad vs Getafe                               49%   27%   24%    48%   52%  1-1
-  2026-12-13 Ath Madrid vs Valencia                           61%   23%   16%    53%   50%  2-0
   2026-12-20 Ath Bilbao vs Betis                              38%   27%   34%    52%   57%  1-1
   2026-12-20 Getafe vs Levante                                45%   28%   26%    45%   50%  1-1
   2026-12-20 Alaves vs Elche                                  50%   27%   23%    50%   53%  1-1
   2026-12-20 Valencia vs Espanol                              48%   28%   24%    47%   51%  1-1
   2026-12-20 Osasuna vs Villarreal                            32%   28%   39%    48%   54%  1-1
+  2026-12-20 Barcelona vs Sociedad                            78%   14%    7%    68%   50%  2-0
+  2026-12-20 Celta vs Ath Madrid                              33%   28%   39%    48%   54%  1-1
+  2026-12-20 Vallecano vs Malaga                              62%   23%   15%    55%   52%  2-0
+  2026-12-20 La Coruna vs Real Madrid                         16%   23%   62%    56%   53%  0-2
+  2026-12-20 Sevilla vs Santander                             55%   24%   21%    56%   57%  1-1
+  2027-01-03 Real Madrid vs Getafe                            75%   17%    8%    58%   44%  2-0
+  2027-01-03 Sociedad vs Osasuna                              48%   27%   26%    52%   55%  1-1
+  2027-01-03 Levante vs Valencia                              42%   28%   30%    47%   53%  1-1
+  2027-01-03 Santander vs Ath Bilbao                          38%   27%   35%    54%   58%  1-1
+  2027-01-03 Malaga vs Elche                                  37%   28%   35%    49%   54%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

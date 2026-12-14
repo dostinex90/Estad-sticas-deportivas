@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-12-13 01:17 UTC_
+_Actualizado automáticamente: 2026-12-14 01:05 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -147,20 +147,20 @@ Validación histórica del modelo (sin mirar el futuro)
 ```
 Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ══════════════════════════════════════════════════════════════════
-  Partidos evaluados: 193
-  Acierto ganador (combinado)        █████████████░░░░░░░  67.4%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.7%
-  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.1%
-  Acierto del favorito del mercado   ██████████████░░░░░░  67.9%
-  Brier score: 0.211 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.609
-  Error medio del margen: 9.45 pts · del total: 11.42 pts
+  Partidos evaluados: 205
+  Acierto ganador (combinado)        █████████████░░░░░░░  67.3%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.9%
+  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.5%
+  Acierto del favorito del mercado   █████████████░░░░░░░  67.3%
+  Brier score: 0.208 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.604
+  Error medio del margen: 9.60 pts · del total: 11.36 pts
 
 ── Frente a las casas de apuestas ──────────────────────────────
-  Error medio del margen: modelo 9.45 pts vs mercado 9.32 pts
-  Acierto contra el spread           ██████████░░░░░░░░░░  52.2%  (186)
-  ATS con diferencia ≥3 pts          ██████████░░░░░░░░░░  52.5%  (40)
-  Error medio del total: modelo 11.42 vs mercado 10.56
-  Acierto over/under                 █████████░░░░░░░░░░░  43.5%  (193)
+  Error medio del margen: modelo 9.60 pts vs mercado 9.47 pts
+  Acierto contra el spread           ███████████░░░░░░░░░  53.0%  (198)
+  ATS con diferencia ≥3 pts          ██████████░░░░░░░░░░  52.3%  (44)
+  Error medio del total: modelo 11.36 vs mercado 10.58
+  Acierto over/under                 █████████░░░░░░░░░░░  44.9%  (205)
   Para ganar apostando a -110 hace falta acertar más del 52.4% contra el spread.
 ```
 
@@ -169,12 +169,12 @@ Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ```
 Validación del modelo en 2026-27 (día a día, sin datos futuros)
 ═══════════════════════════════════════════════════════════════
-  Partidos evaluados: 356
-  Acierto ganador (combinado)        █████████████░░░░░░░  65.4%
+  Partidos evaluados: 364
+  Acierto ganador (combinado)        █████████████░░░░░░░  65.1%
   Acierto ganador (solo Elo)         █████████████░░░░░░░  62.6%
   Acierto ganador (solo ratings)     █████████████░░░░░░░  64.3%
-  Gana siempre el local              ██████████░░░░░░░░░░  51.1%
-  Brier score: 0.216 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.230 · log-loss 0.622
-  Error medio del margen: 11.17 pts · del total: 15.02 pts
+  Gana siempre el local              ██████████░░░░░░░░░░  50.5%
+  Brier score: 0.217 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.230 · log-loss 0.623
+  Error medio del margen: 11.21 pts · del total: 15.09 pts
   La base no tiene líneas de apuestas de la NBA, así que no hay comparación con el mercado.
 ```
