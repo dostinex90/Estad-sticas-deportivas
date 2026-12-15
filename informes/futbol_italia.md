@@ -1,30 +1,28 @@
 # Serie A: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-14 01:05 UTC_
+_Actualizado automáticamente: 2026-12-15 06:48 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
-
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-20 Milan vs Como                                    37%   31%   33%    40%   47%  1-1
-  2026-12-20 Sassuolo vs Parma                                39%   30%   31%    42%   49%  1-1
+  2026-12-20 Milan vs Como                                    37%   30%   33%    41%   48%  1-1
+  2026-12-20 Sassuolo vs Parma                                39%   30%   31%    41%   48%  1-1
   2026-12-20 Roma vs Juventus                                 38%   30%   32%    43%   50%  1-1
   2026-12-20 Frosinone vs Lazio                               24%   26%   49%    51%   54%  1-1
-  2026-12-20 Atalanta vs Napoli                               31%   29%   40%    44%   50%  1-1
+  2026-12-20 Atalanta vs Napoli                               31%   29%   39%    44%   51%  1-1
   2026-12-20 Fiorentina vs Bologna                            34%   30%   36%    42%   49%  1-1
-  2026-12-20 Genoa vs Udinese                                 36%   30%   34%    41%   48%  1-1
+  2026-12-20 Genoa vs Udinese                                 36%   30%   34%    41%   49%  1-1
   2026-12-20 Lecce vs Inter                                   10%   20%   70%    53%   45%  0-2
-  2026-12-20 Torino vs Cagliari                               39%   30%   31%    42%   49%  1-1
-  2026-12-20 Venezia vs Monza                                 40%   28%   31%    47%   53%  1-1
-  2027-01-03 Udinese vs Atalanta                              25%   28%   47%    46%   51%  1-1
+  2026-12-20 Torino vs Cagliari                               40%   30%   30%    42%   49%  1-1
+  2026-12-20 Venezia vs Monza                                 39%   29%   32%    46%   52%  1-1
+  2027-01-03 Udinese vs Atalanta                              25%   28%   47%    47%   51%  1-1
   2027-01-03 Como vs Lecce                                    59%   26%   16%    44%   44%  1-0
-  2027-01-03 Roma vs Frosinone                                67%   21%   13%    58%   52%  2-0
-  2027-01-03 Parma vs Napoli                                  16%   26%   58%    43%   44%  0-1
-  2027-01-03 Cagliari vs Genoa                                37%   31%   33%    40%   48%  1-1
+  2027-01-03 Roma vs Frosinone                                66%   21%   13%    58%   52%  2-0
+  2027-01-03 Parma vs Napoli                                  16%   26%   58%    44%   44%  0-1
+  2027-01-03 Cagliari vs Genoa                                37%   31%   32%    40%   47%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
@@ -36,26 +34,26 @@ Clasificación general
 ═════════════════════
   #  Equipo      PJ   G   E   P   GF   GC   DG  Pts   PPP  Forma
 ─────────────────────────────────────────────────────────────────
-  1  Lazio       14  11   3   0   32   12  +20   36  2.57  GEGGE
-  2  Roma        14  10   3   1   40   12  +28   33  2.36  GGGGP
-  3  Inter       14  10   3   1   40   21  +19   33  2.36  PGEGE
-  4  Milan       14  10   3   1   30   14  +16   33  2.36  GGGGG
-  5  Como        14   9   2   3   23   12  +11   29  2.07  GPGGP
-  6  Frosinone   14   7   3   4   32   24   +8   24  1.71  GPPGE
-  7  Juventus    14   7   3   4   23   15   +8   24  1.71  GEGPG
-  8  Bologna     14   6   4   4   18   15   +3   22  1.57  GGEEG
-  9  Napoli      14   5   4   5   19   15   +4   19  1.36  PEGEP
- 10  Atalanta    14   5   4   5   25   27   -2   19  1.36  PGEGE
- 11  Genoa       14   5   2   7   15   22   -7   17  1.21  GPGPE
- 12  Cagliari    14   5   1   8   11   21  -10   16  1.14  PGPPP
- 13  Torino      14   4   3   7   18   22   -4   15  1.07  PEPPE
- 14  Monza       14   4   1   9   22   29   -7   13  0.93  PPGPG
- 15  Lecce       14   4   1   9   14   27  -13   13  0.93  PEPPG
- 16  Fiorentina  14   3   3   8   20   30  -10   12  0.86  GEPPG
- 17  Venezia     14   3   1  10   10   26  -16   10  0.71  PGPEG
- 18  Sassuolo    14   2   3   9   17   33  -16    9  0.64  PPPEP
- 19  Udinese     14   2   3   9   14   30  -16    9  0.64  PPEGP
- 20  Parma       14   2   2  10   10   26  -16    8  0.57  GPPPP
+  1  Lazio       15  12   3   0   34   13  +21   39  2.60  EGGEG
+  2  Inter       15  10   4   1   43   24  +19   34  2.27  GEGEE
+  3  Milan       15  10   4   1   31   15  +16   34  2.27  GGGGE
+  4  Roma        15  10   3   2   41   14  +27   33  2.20  GGGPP
+  5  Como        15  10   2   3   25   13  +12   32  2.13  PGGPG
+  6  Frosinone   15   8   3   4   35   26   +9   27  1.80  PPGEG
+  7  Juventus    15   7   3   5   24   17   +7   24  1.60  EGPGP
+  8  Bologna     15   6   4   5   19   17   +2   22  1.47  GEEGP
+  9  Atalanta    15   6   4   5   28   27   +1   22  1.47  GEGEG
+ 10  Napoli      15   5   5   5   20   16   +4   20  1.33  EGEPE
+ 11  Genoa       15   5   2   8   15   25  -10   17  1.13  PGPEP
+ 12  Cagliari    15   5   2   8   11   21  -10   17  1.13  GPPPE
+ 13  Torino      15   4   4   7   21   25   -4   16  1.07  EPPEE
+ 14  Monza       15   5   1   9   24   30   -6   16  1.07  PGPGG
+ 15  Lecce       15   4   1  10   14   28  -14   13  0.87  EPPGP
+ 16  Fiorentina  15   3   3   9   20   31  -11   12  0.80  EPPGP
+ 17  Sassuolo    15   3   3   9   18   33  -15   12  0.80  PPEPG
+ 18  Parma       15   3   2  10   11   26  -15   11  0.73  PPPPG
+ 19  Venezia     15   3   2  10   10   26  -16   11  0.73  GPEGE
+ 20  Udinese     15   2   3  10   16   33  -17    9  0.60  PEGPP
 ```
 
 ## Ranking de fuerza
@@ -67,24 +65,24 @@ Ranking de fuerza
   DG esp.: diferencia de goles esperada por partido contra un rival medio en campo neutral.
 
    #  Equipo        Elo  Ataque  Defensa  DG esp.  Tendencia Elo
-   1  Inter        1723    1.53     0.83    +0.96  ▁▂▂▄▆▆█▃▆▅▆▅
-   2  Roma         1680    1.33     0.85    +0.65  ▁▂▂▂▃▃▄▅▆▇█▆
-   3  Como         1645    1.18     0.66    +0.71  ▄▅▁▁▃▄▆▇▅▆█▄
-   4  Milan        1632    1.05     0.83    +0.29  ▁▁▂▂▃▄▂▄▅▇██
-   5  Lazio        1619    1.05     0.93    +0.17  ▁▁▂▃▅▅▆▇▇▇██
-   6  Juventus     1588    1.21     0.70    +0.69  █▅█▇▃▅▁▄▄▆▃▅
-   7  Napoli       1575    1.13     0.75    +0.53  ▄▅▅█▄▄█▅▄▆▅▁
-   8  Frosinone    1545    1.47     1.32    +0.22  ▁▁▄▂▄▄▆█▆▄▅▆
-   9  Bologna      1540    0.95     0.83    +0.16  ▂▁▁▂▁▃▅▆▇▇▇█
-  10  Atalanta     1534    1.15     1.04    +0.15  █▆▅▆▅▅▄▁▂▃▄▅
-  11  Monza        1478    1.12     1.28    -0.23  ▇▅▇▅█▇▄▃▁▄▃▆
-  12  Genoa        1462    0.82     0.97    -0.20  ▂▂▁▂▂▃▅▇▆█▇▇
-  13  Fiorentina   1454    0.98     1.07    -0.12  ▃██▅▃▂▂▇▇▃▁▄
-  14  Torino       1450    0.90     1.06    -0.22  ▃▁▁▃▆█▆▅▄▃▂▂
-  15  Cagliari     1431    0.81     1.07    -0.36  ▅▆██▆▄▃▃▄▃▃▁
-  16  Udinese      1430    0.90     1.07    -0.23  ██▆▆▄▃▃▂▁▁▂▁
-  17  Venezia      1429    0.84     1.21    -0.50  █▅▃▂▄▂▁▁▂▁▁▃
-  18  Lecce        1413    0.78     1.04    -0.35  ▆▇▆▄█▆▅▃▃▂▁▄
-  19  Sassuolo     1410    0.91     1.22    -0.42  ▇█▇▇▆▆▅▃▃▁▂▁
-  20  Parma        1405    0.68     1.05    -0.52  ▇▆█▇▃▂▂▇▆▄▂▁
+   1  Inter        1715    1.53     0.85    +0.93  ▁▁▂▅▆█▂▅▄▆▄▂
+   2  Roma         1670    1.31     0.85    +0.63  ▁▁▁▂▂▃▅▅▇█▆▄
+   3  Como         1651    1.19     0.67    +0.71  ▅▁▁▃▄▆▇▅▆█▄▅
+   4  Milan        1632    1.07     0.85    +0.30  ▁▂▂▃▄▂▄▅▇███
+   5  Lazio        1629    1.05     0.91    +0.19  ▁▂▃▅▅▆▆▆▇█▇█
+   6  Napoli       1575    1.15     0.77    +0.52  ▅▅█▄▄█▅▄▆▅▁▁
+   7  Juventus     1573    1.18     0.71    +0.65  ▆██▃▅▁▄▄▆▃▅▂
+   8  Frosinone    1553    1.53     1.32    +0.29  ▁▄▂▄▄▆█▆▄▅▆█
+   9  Atalanta     1545    1.17     1.04    +0.19  █▆█▆▆▆▁▃▄▅▆█
+  10  Bologna      1534    0.96     0.84    +0.16  ▁▁▂▁▃▅▆▇▇▇█▇
+  11  Monza        1492    1.12     1.23    -0.15  ▅▆▅▇▆▄▃▁▃▂▆█
+  12  Torino       1457    0.92     1.06    -0.19  ▁▁▃▆█▆▅▄▃▂▂▄
+  13  Genoa        1451    0.81     0.99    -0.25  ▂▁▂▂▃▅▇▆█▇▇▆
+  14  Fiorentina   1445    0.97     1.07    -0.14  ██▅▃▂▂▇▇▃▁▄▂
+  15  Venezia      1430    0.79     1.18    -0.53  █▄▂▆▃▂▁▃▁▁▄▄
+  16  Cagliari     1430    0.80     1.05    -0.35  ▆██▆▄▃▃▄▄▃▁▁
+  17  Sassuolo     1422    0.90     1.21    -0.41  █▇▇▆▆▅▃▃▁▂▁▂
+  18  Udinese      1422    0.90     1.10    -0.27  █▇▆▄▃▃▂▁▂▃▂▁
+  19  Parma        1414    0.67     1.04    -0.51  ▆█▇▃▂▂▇▆▄▂▁▃
+  20  Lecce        1402    0.76     1.03    -0.36  ▇▆▄█▆▅▃▃▂▁▄▂
 ```
