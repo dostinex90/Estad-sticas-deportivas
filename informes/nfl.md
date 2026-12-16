@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-16 04:25 UTC_
+_Actualizado automáticamente: 2026-12-16 19:31 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -16,14 +16,14 @@ Pronósticos semana 15 — 2026
   MIA @ GB    2026-12-20         79.9%     -10.3     -13.5   -3.2   43.2     42.5   +0.0
   JAX @ HOU   2026-12-20         41.0%      +2.8      -3.5   -6.3   43.9     42.5   +0.0
   DAL @ LA    2026-12-20         70.3%      -6.5      -3.5   +3.0   53.5     51.5   +0.0
-  DEN @ LV    2026-12-20         17.3%     +11.5      +6.5   -5.0   49.4     45.5   +0.0
-  DET @ MIN   2026-12-20         54.2%      -1.3      -4.5   -3.2   41.6     45.5   +0.0
+  DEN @ LV    2026-12-20         17.3%     +11.5      +7.0   -4.5   49.4     45.5   +0.0
+  DET @ MIN   2026-12-20         54.2%      -1.3      -4.5   -3.2   41.6     44.5   +0.0
   CLE @ NYG   2026-12-20         66.7%      -5.3      -3.0   +2.3   40.6     41.5   +0.0
-  BAL @ PIT   2026-12-20         60.1%      -3.2      -2.5   +0.7   44.3     38.5   +0.0
+  BAL @ PIT   2026-12-20         60.1%      -3.2      -2.5   +0.7   44.3     39.5   +0.0
   NO @ TB     2026-12-20         80.6%     -10.6      -6.5   +4.1   45.7     42.5   +0.0
-  IND @ TEN   2026-12-20         46.5%      +1.1      -1.5   -2.6   49.4     48.5   +0.0
+  IND @ TEN   2026-12-20         46.5%      +1.1      +1.5   +0.4   49.4     48.5   +0.0
   ATL @ WAS   2026-12-20         66.4%      -5.2      -5.5   -0.3   44.2     41.5   +0.0
-  NE @ KC     2026-12-21         76.2%      -8.7     -10.5   -1.8   40.6     38.5   +0.0
+  NE @ KC     2026-12-21         76.2%      -8.7     -10.5   -1.8   40.6     37.5   +0.0
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
