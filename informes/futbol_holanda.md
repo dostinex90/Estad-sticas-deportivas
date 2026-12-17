@@ -1,6 +1,6 @@
 # Eredivisie: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-16 19:31 UTC_
+_Actualizado automáticamente: 2026-12-17 15:54 UTC_
 
 ## Pronósticos de los próximos partidos
 

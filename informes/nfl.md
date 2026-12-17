@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-16 19:31 UTC_
+_Actualizado automáticamente: 2026-12-17 15:54 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -8,13 +8,13 @@ _Actualizado automáticamente: 2026-12-16 19:31 UTC_
 Pronósticos semana 15 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  SF @ LAC    2026-12-17         19.5%     +10.5     +10.5   -0.0   47.5     50.5   +0.0
+  SF @ LAC    2026-12-17         18.4%     +11.0     +10.5   -0.5   47.5     50.5   -0.5
   CHI @ BUF   2026-12-19         61.2%      -3.5      -3.0   +0.5   53.5     56.5   +0.0
-  SEA @ PHI   2026-12-19         21.8%      +9.6     +11.5   +1.9   38.9     39.5   +0.0
-  NYJ @ ARI   2026-12-20         46.2%      +1.2      +4.5   +3.3   47.8     43.5   +0.0
+  SEA @ PHI   2026-12-19         21.8%      +9.6     +11.5   +1.9   38.9     38.5   +0.0
+  NYJ @ ARI   2026-12-20         46.2%      +1.2      +5.5   +4.3   47.8     43.5   +0.0
   CIN @ CAR   2026-12-20         43.3%      +2.1      +3.5   +1.4   55.7     55.5   +0.0
   MIA @ GB    2026-12-20         79.9%     -10.3     -13.5   -3.2   43.2     42.5   +0.0
-  JAX @ HOU   2026-12-20         41.0%      +2.8      -3.5   -6.3   43.9     42.5   +0.0
+  JAX @ HOU   2026-12-20         41.0%      +2.8      -3.0   -5.8   43.9     42.5   +0.0
   DAL @ LA    2026-12-20         70.3%      -6.5      -3.5   +3.0   53.5     51.5   +0.0
   DEN @ LV    2026-12-20         17.3%     +11.5      +7.0   -4.5   49.4     45.5   +0.0
   DET @ MIN   2026-12-20         54.2%      -1.3      -4.5   -3.2   41.6     44.5   +0.0
@@ -28,6 +28,8 @@ Pronósticos semana 15 — 2026
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
   Bajas = puntos que gana (+) o pierde (−) el local por los lesionados de ambos equipos (parte oficial).
+    SF @ LAC     bajas LAC: Daiyan Henley (LB) -0.6, Kimani Vidal (RB) -0.3
+    SF @ LAC     bajas SF: Deommodore Lenoir (CB) -0.4
 ```
 
 ## Probabilidades de playoffs
@@ -57,9 +59,9 @@ Simulación de la temporada 2026 (5000 simulaciones, 64 partidos pendientes)
 
 ── NFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
-  San Francisco 49ers              15.1  ████████████████████ 100.0%    100.0%     95.5%
+  San Francisco 49ers              15.1  ████████████████████ 100.0%    100.0%     95.7%
   Minnesota Vikings                12.5  ████████████████████  99.6%     35.3%      1.1%
-  Chicago Bears                    13.2  ████████████████████  99.5%     43.4%      2.8%
+  Chicago Bears                    13.2  ████████████████████  99.5%     43.4%      2.7%
   Detroit Lions                    12.1  ███████████████████░  96.8%     21.3%      0.5%
   Carolina Panthers                 8.8  █████████████████░░░  84.5%     84.4%      0.0%
   New York Giants                   9.5  ████████████████░░░░  81.9%     81.7%      0.0%
