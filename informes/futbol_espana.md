@@ -1,6 +1,6 @@
 # LaLiga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-18 15:51 UTC_
+_Actualizado automáticamente: 2026-12-19 15:03 UTC_
 
 ## Pronósticos de los próximos partidos
 
