@@ -1,28 +1,30 @@
 # Bundesliga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-19 15:03 UTC_
+_Actualizado automáticamente: 2026-12-20 15:20 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-19 Schalke 04 vs MGladbach                          36%   26%   39%    60%   63%  1-1
-  2026-12-19 Bayern Munich vs Werder Bremen                   84%   10%    5%    78%   53%  3-0
-  2026-12-19 Elversberg vs Hamburg                            43%   25%   32%    62%   64%  1-1
-  2026-12-19 Leverkusen vs Ein Frankfurt                      61%   21%   18%    67%   63%  2-1
-  2026-12-19 Freiburg vs Stuttgart                            39%   25%   36%    61%   64%  1-1
-  2026-12-19 RB Leipzig vs Dortmund                           38%   25%   37%    61%   64%  1-1
-  2026-12-19 Mainz vs FC Koln                                 57%   23%   21%    64%   62%  1-1
-  2026-12-19 Union Berlin vs Hoffenheim                       34%   26%   40%    59%   62%  1-1
-  2026-12-19 Augsburg vs Paderborn                            61%   21%   18%    66%   62%  2-1
   2027-01-09 Stuttgart vs Augsburg                            59%   21%   20%    68%   65%  2-1
   2027-01-09 Hamburg vs Leverkusen                            25%   24%   52%    62%   63%  1-1
   2027-01-09 FC Koln vs Freiburg                              33%   26%   41%    59%   62%  1-1
   2027-01-09 Ein Frankfurt vs Schalke 04                      65%   20%   15%    65%   59%  2-1
   2027-01-09 Hoffenheim vs Elversberg                         62%   21%   17%    66%   62%  2-1
   2027-01-09 MGladbach vs Bayern Munich                       12%   17%   71%    71%   60%  1-2
+  2027-01-09 Dortmund vs Mainz                                65%   20%   15%    64%   58%  2-1
+  2027-01-09 Werder Bremen vs Union Berlin                    48%   25%   27%    60%   62%  1-1
+  2027-01-09 Paderborn vs RB Leipzig                          22%   22%   55%    66%   64%  1-1
+  2027-01-13 Mainz vs Hoffenheim                              42%   25%   33%    62%   64%  1-1
+  2027-01-13 Freiburg vs Hamburg                              57%   23%   20%    61%   59%  1-1
+  2027-01-13 Schalke 04 vs Werder Bremen                      35%   26%   39%    59%   62%  1-1
+  2027-01-13 RB Leipzig vs Stuttgart                          49%   23%   28%    67%   67%  1-1
+  2027-01-13 Union Berlin vs Paderborn                        52%   24%   24%    60%   61%  1-1
+  2027-01-13 Bayern Munich vs Leverkusen                      67%   18%   14%    70%   62%  2-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

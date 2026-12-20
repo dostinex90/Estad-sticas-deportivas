@@ -1,28 +1,30 @@
 # Premier League: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-19 15:03 UTC_
+_Actualizado automáticamente: 2026-12-20 15:20 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-19 Leeds vs Fulham                                  44%   28%   28%    48%   53%  1-1
-  2026-12-19 Brighton vs Ipswich                              65%   21%   14%    57%   52%  2-0
-  2026-12-19 Nottm Forest vs Everton                          43%   28%   29%    49%   54%  1-1
-  2026-12-19 Brentford vs Newcastle                           46%   27%   27%    52%   56%  1-1
-  2026-12-19 Man City vs Hull                                 78%   15%    7%    65%   48%  2-0
-  2026-12-19 Sunderland vs Crystal Palace                     40%   28%   32%    50%   55%  1-1
-  2026-12-19 Bournemouth vs Coventry                          65%   21%   14%    59%   53%  2-0
-  2026-12-19 Arsenal vs Man United                            57%   24%   19%    55%   54%  1-1
-  2026-12-19 Liverpool vs Tottenham                           56%   25%   20%    52%   53%  1-1
-  2026-12-19 Chelsea vs Aston Villa                           43%   26%   31%    55%   59%  1-1
   2026-12-26 Aston Villa vs Leeds                             49%   26%   25%    52%   55%  1-1
   2026-12-26 Everton vs Sunderland                            50%   27%   23%    50%   53%  1-1
   2026-12-26 Fulham vs Brighton                               37%   28%   35%    48%   54%  1-1
   2026-12-26 Tottenham vs Bournemouth                         35%   28%   37%    50%   55%  1-1
   2026-12-26 Ipswich vs Brentford                             27%   27%   46%    52%   56%  1-1
+  2026-12-26 Hull vs Liverpool                                19%   24%   57%    55%   54%  1-1
+  2026-12-26 Newcastle vs Man City                            28%   27%   45%    52%   56%  1-1
+  2026-12-27 Coventry vs Chelsea                              26%   26%   48%    56%   58%  1-1
+  2026-12-27 Man United vs Nottm Forest                       52%   25%   23%    54%   56%  1-1
+  2026-12-27 Crystal Palace vs Arsenal                        21%   26%   53%    52%   53%  1-1
+  2026-12-29 Hull vs Leeds                                    26%   27%   47%    50%   54%  1-1
+  2026-12-29 Tottenham vs Brighton                            35%   28%   37%    48%   54%  1-1
+  2026-12-29 Everton vs Man City                              28%   27%   45%    52%   56%  1-1
+  2026-12-30 Fulham vs Arsenal                                24%   27%   49%    48%   52%  1-1
+  2026-12-30 Coventry vs Brentford                            27%   27%   46%    53%   57%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
