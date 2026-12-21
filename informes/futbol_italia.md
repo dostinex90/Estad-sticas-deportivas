@@ -1,28 +1,30 @@
 # Serie A: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-20 15:20 UTC_
+_Actualizado automáticamente: 2026-12-21 19:10 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-20 Milan vs Como                                    37%   30%   33%    41%   48%  1-1
-  2026-12-20 Sassuolo vs Parma                                39%   30%   31%    41%   48%  1-1
-  2026-12-20 Roma vs Juventus                                 38%   30%   32%    43%   50%  1-1
-  2026-12-20 Frosinone vs Lazio                               24%   26%   49%    51%   54%  1-1
-  2026-12-20 Atalanta vs Napoli                               31%   29%   39%    44%   51%  1-1
-  2026-12-20 Fiorentina vs Bologna                            34%   30%   36%    42%   49%  1-1
-  2026-12-20 Genoa vs Udinese                                 36%   30%   34%    41%   49%  1-1
-  2026-12-20 Lecce vs Inter                                   10%   20%   70%    53%   45%  0-2
-  2026-12-20 Torino vs Cagliari                               40%   30%   30%    42%   49%  1-1
-  2026-12-20 Venezia vs Monza                                 39%   29%   32%    46%   52%  1-1
   2027-01-03 Udinese vs Atalanta                              25%   28%   47%    47%   51%  1-1
   2027-01-03 Como vs Lecce                                    59%   26%   16%    44%   44%  1-0
   2027-01-03 Roma vs Frosinone                                66%   21%   13%    58%   52%  2-0
   2027-01-03 Parma vs Napoli                                  16%   26%   58%    44%   44%  0-1
   2027-01-03 Cagliari vs Genoa                                37%   31%   32%    40%   47%  1-1
+  2027-01-03 Torino vs Venezia                                45%   29%   27%    43%   49%  1-1
+  2027-01-03 Monza vs Milan                                   18%   25%   57%    49%   50%  1-1
+  2027-01-03 Inter vs Sassuolo                                74%   17%    8%    59%   46%  2-0
+  2027-01-03 Bologna vs Juventus                              27%   30%   44%    41%   47%  1-1
+  2027-01-03 Fiorentina vs Lazio                              32%   30%   39%    44%   50%  1-1
+  2027-01-06 Frosinone vs Bologna                             27%   28%   46%    49%   53%  1-1
+  2027-01-06 Sassuolo vs Udinese                              35%   29%   35%    44%   51%  1-1
+  2027-01-06 Genoa vs Monza                                   44%   29%   27%    45%   51%  1-1
+  2027-01-06 Venezia vs Roma                                  15%   24%   60%    49%   47%  0-1
+  2027-01-06 Napoli vs Cagliari                               62%   24%   14%    47%   45%  1-0
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
