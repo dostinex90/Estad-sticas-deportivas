@@ -1,14 +1,29 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-21 19:10 UTC_
+_Actualizado automáticamente: 2026-12-22 16:56 UTC_
 
 ## Pronósticos de la próxima semana
 
 ```
-Pronósticos semana 15 — 2026
+Pronósticos semana 16 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  NE @ KC     2026-12-21         76.0%      -8.6     -10.5   -1.9   40.5     36.5   -0.0
+  HOU @ PHI   2026-12-24         36.0%      +4.4      +7.0   +2.6   41.2     36.5   +0.0
+  GB @ CHI    2026-12-25         67.5%      -5.6      -3.5   +2.1   48.6     49.5   +0.0
+  BUF @ DEN   2026-12-25         43.3%      +2.1      +3.0   +0.9   50.8     52.5   +0.0
+  LA @ SEA    2026-12-25         64.3%      -4.5      -3.5   +1.0   38.7     40.5   +0.0
+  CIN @ IND   2026-12-26         33.5%      +5.2      +7.0   +1.8   51.6     53.5   +0.0
+  WAS @ MIN   2026-12-26         73.7%      -7.8      -7.0   +0.8   37.0     42.5   +0.0
+  TB @ ATL    2026-12-27         46.0%      +1.2      +3.0   +1.8   43.6     42.5   +0.0
+  CLE @ BAL   2026-12-27         65.7%      -5.0      -3.0   +2.0   41.7     40.5   +0.0
+  JAX @ DAL   2026-12-27         29.3%      +6.7      +3.5   -3.2   55.2     54.5   +0.0
+  SF @ KC     2026-12-27         44.4%      +1.7      +3.0   +1.3   45.8     46.5   +0.0
+  TEN @ LV    2026-12-27         61.8%      -3.7      -2.5   +1.2   52.5     51.5   +0.0
+  LAC @ MIA   2026-12-27         47.9%      +0.6      +4.5   +3.9   40.1     41.5   +0.0
+  ARI @ NO    2026-12-27         62.0%      -3.7      -6.5   -2.8   49.6     44.5   +0.0
+  NE @ NYJ    2026-12-27         49.3%      +0.2      -1.5   -1.7   44.2     40.5   +0.0
+  CAR @ PIT   2026-12-27         40.9%      +2.8      +3.0   +0.2   47.4     42.5   +0.0
+  NYG @ DET   2026-12-28         74.7%      -8.1      -6.0   +2.1   51.0     49.5   +0.0
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
@@ -18,41 +33,41 @@ Pronósticos semana 15 — 2026
 ## Probabilidades de playoffs
 
 ```
-Simulación de la temporada 2026 (5000 simulaciones, 49 partidos pendientes)
+Simulación de la temporada 2026 (5000 simulaciones, 48 partidos pendientes)
 ═══════════════════════════════════════════════════════════════════════════
 
 ── AFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
-  Buffalo Bills                    14.3  ████████████████████ 100.0%    100.0%     75.4%
-  Denver Broncos                   12.7  ████████████████████ 100.0%     75.6%     20.9%
-  Jacksonville Jaguars             12.3  ████████████████████ 100.0%    100.0%      2.7%
-  Kansas City Chiefs               11.8  ████████████████████  99.0%     24.4%      0.9%
-  Cincinnati Bengals               11.1  ███████████████████░  95.9%     69.6%      0.0%
-  Pittsburgh Steelers              10.2  ██████████████████░░  91.3%     20.8%      0.0%
-  New England Patriots              9.1  ████████████░░░░░░░░  62.0%      0.0%      0.0%
-  Cleveland Browns                  9.3  ██████████░░░░░░░░░░  51.5%      9.7%      0.0%
-  Houston Texans                    6.8  ░░░░░░░░░░░░░░░░░░░░   0.2%      0.0%      0.0%
+  Buffalo Bills                    14.3  ████████████████████ 100.0%    100.0%     76.7%
+  Denver Broncos                   12.7  ████████████████████ 100.0%     90.5%     21.3%
+  Jacksonville Jaguars             12.3  ████████████████████ 100.0%    100.0%      2.0%
+  Kansas City Chiefs               11.0  ███████████████████░  96.2%      9.5%      0.0%
+  Cincinnati Bengals               11.1  ██████████████████░░  92.4%     70.2%      0.0%
+  New England Patriots              9.9  █████████████████░░░  87.5%      0.0%      0.0%
+  Pittsburgh Steelers              10.1  █████████████████░░░  85.0%     19.0%      0.0%
+  Cleveland Browns                  9.3  ████████░░░░░░░░░░░░  38.9%     10.8%      0.0%
+  Houston Texans                    6.9  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Las Vegas Raiders                 6.3  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   New York Jets                     6.0  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Baltimore Ravens                  5.9  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
-  Indianapolis Colts                5.0  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
+  Indianapolis Colts                4.9  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Tennessee Titans                  3.9  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Los Angeles Chargers              3.0  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Miami Dolphins                    1.8  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
 
 ── NFC ─────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                        División  1º conf.
-  San Francisco 49ers              15.3  ████████████████████ 100.0%    100.0%     99.1%
-  Detroit Lions                    12.7  ████████████████████  99.6%     52.1%      0.8%
-  Carolina Panthers                 9.6  ████████████████████  99.6%     99.6%      0.0%
-  Minnesota Vikings                11.9  ████████████████████  98.8%     16.1%      0.0%
-  Chicago Bears                    12.7  ████████████████████  98.5%     31.8%      0.2%
-  New York Giants                   9.9  ███████████████████░  96.3%     96.3%      0.0%
-  Seattle Seahawks                 10.8  ████████████████░░░░  80.9%      0.0%      0.0%
-  Los Angeles Rams                  9.4  ███░░░░░░░░░░░░░░░░░  15.0%      0.0%      0.0%
-  Green Bay Packers                 9.4  █░░░░░░░░░░░░░░░░░░░   7.1%      0.0%      0.0%
-  Washington Commanders             7.5  █░░░░░░░░░░░░░░░░░░░   3.7%      3.7%      0.0%
-  Tampa Bay Buccaneers              6.4  ░░░░░░░░░░░░░░░░░░░░   0.4%      0.4%      0.0%
+  San Francisco 49ers              15.3  ████████████████████ 100.0%    100.0%     99.2%
+  Carolina Panthers                 9.7  ████████████████████  99.7%     99.7%      0.0%
+  Detroit Lions                    12.7  ████████████████████  99.6%     49.2%      0.7%
+  Minnesota Vikings                11.9  ████████████████████  98.8%     16.5%      0.0%
+  Chicago Bears                    12.8  ████████████████████  98.6%     34.3%      0.1%
+  New York Giants                   9.9  ███████████████████░  96.5%     96.5%      0.0%
+  Seattle Seahawks                 10.8  ████████████████░░░░  80.5%      0.0%      0.0%
+  Los Angeles Rams                  9.4  ███░░░░░░░░░░░░░░░░░  15.5%      0.0%      0.0%
+  Green Bay Packers                 9.4  █░░░░░░░░░░░░░░░░░░░   7.0%      0.0%      0.0%
+  Washington Commanders             7.5  █░░░░░░░░░░░░░░░░░░░   3.5%      3.5%      0.0%
+  Tampa Bay Buccaneers              6.4  ░░░░░░░░░░░░░░░░░░░░   0.3%      0.3%      0.0%
   Dallas Cowboys                    6.3  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   New Orleans Saints                5.5  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
   Atlanta Falcons                   5.3  ░░░░░░░░░░░░░░░░░░░░   0.0%      0.0%      0.0%
@@ -74,11 +89,11 @@ Clasificación de playoffs 2026
 2xDEN        11-3  .786  337  299   +38     6-0     5-3    4-1    7-2     W3  WLWWW
 3xJAX        10-4  .714  376  233  +143     5-0     5-4    4-1    9-2     W2  LWLWW
 4xCIN         9-5  .643  377  316   +61     5-1     4-4    2-2    6-3     L1  LWLWL
-5*KC          9-4  .692  318  216  +102     5-0     4-4    3-1    6-3     L1  WWLWL
+5*KC          9-5  .643  338  239   +99     5-1     4-4    3-1    6-4     L2  WLWLL
 6*PIT       8-5-1  .607  276  256   +20   6-0-1     2-5  2-2-1  5-4-1     T1  LWWLT
-7*CLE         8-6  .571  268  280   -12     6-1     2-5    3-1    5-4     L1  WLWWL
+7*NE          8-6  .571  314  306    +8     4-2     4-4    4-0    8-1     W1  LWWLW
   ······································································
-  NE          7-6  .538  291  286    +5     4-2     3-4    4-0    7-1     L1  LLWWL
+  CLE         8-6  .571  268  280   -12     6-1     2-5    3-1    5-4     L1  WLWWL
   HOU         5-9  .357  324  296   +28     2-5     3-4    3-2    5-6     L3  WWLLL
   NYJ         5-9  .357  301  328   -27     1-5     4-4    1-3    4-6     W1  LWWLW
   LV          5-9  .357  339  412   -73     1-6     4-3    1-4    4-6     L2  LLWLL
@@ -124,17 +139,17 @@ Power ranking 2026
    #  Equipo                      Récord    Elo    SRS    Of.   Def.  Pit.  Elo (temporada)
    1  San Francisco 49ers           13-1   1724   +6.8   +5.3   +1.5  10.3  ▁▂▂▃▄▄▂▃▄▅▆▇██
    2  Buffalo Bills                 12-2   1728   +6.7   +6.1   +0.5   9.5  ▁▂▃▁▂▃▄▆▇▇▇▆▇█
-   3  Jacksonville Jaguars          10-4   1646   +7.1   +2.9   +4.2  10.6  ▂▁▃▅▅▄▅▇█▆▆▅▆█
+   3  Jacksonville Jaguars          10-4   1646   +7.2   +3.0   +4.2  10.6  ▂▁▃▅▅▄▅▇█▆▆▅▆█
    4  Seattle Seahawks               9-5   1666   +6.5   +1.0   +5.4   9.9  ▆█▆▇▅▄▅▁▂▃▂▃▄▅
-   5  Chicago Bears                 11-3   1665   +4.8   +3.6   +1.1   9.1  ▂▁▂▃▁▂▃▅▆▆▇██▇
+   5  Chicago Bears                 11-3   1665   +4.8   +3.6   +1.2   9.1  ▂▁▂▃▁▂▃▅▆▆▇██▇
    6  Detroit Lions                 11-3   1650   +4.3   +4.6   -0.3   8.9  ▃▂▂▁▃▃▄▅▇▇▆▇▇█
-   7  Kansas City Chiefs             9-4   1599   +4.9   +0.3   +4.6   9.3  ▁▂▃▄▅▄▃▄▆▆▆█▆
+   7  Kansas City Chiefs             9-5   1580   +4.6   +0.2   +4.4   9.7  ▁▂▃▄▅▄▃▄▆▆▆█▆▅
    8  Los Angeles Rams               8-6   1604   +3.8   +0.4   +3.4   8.6  ▂▄▃▄▃▁▃▄▅▇█▅▄▅
    9  Minnesota Vikings             10-4   1604   +3.3   -2.7   +6.0   8.6  ▁▄▅▆▇█▆▃▇▄▅▆▇▅
-  10  Denver Broncos                11-3   1631   +2.7   +0.9   +1.8   8.0  ▁▂▃▂▃▄▆▇▇█▅▆▆▆
-  11  New England Patriots           7-6   1562   +2.3   +0.5   +1.9   6.6  ▆▇▅▆██▆▇▄▁▃▄▄
+  10  Denver Broncos                11-3   1631   +2.6   +0.8   +1.8   8.0  ▁▂▃▂▃▄▆▇▇█▅▆▆▆
+  11  New England Patriots           8-6   1581   +2.6   +0.7   +1.9   7.2  ▆▇▅▆██▆▇▄▁▃▄▄▅
   12  Cincinnati Bengals             9-5   1554   +1.8   +3.1   -1.3   8.4  ▁▄▃▂▃▅▆▇█▇█▅▇▅
-  13  Green Bay Packers              8-6   1544   +1.9   +0.9   +1.0   7.6  ▃▄▁▂▄▅▄▅█▆▅▆▅▆
+  13  Green Bay Packers              8-6   1544   +2.0   +0.9   +1.0   7.6  ▃▄▁▂▄▅▄▅█▆▅▆▅▆
   14  Houston Texans                 5-9   1504   +2.0   -0.2   +2.2   7.7  █▄▃▁▃▄▂▄▃▄▅▄▃▁
   15  Pittsburgh Steelers          8-5-1   1550   +0.6   -2.2   +2.8   7.6  ▃▁▂▁▃▅▆▇▅▄▇█▆▆
   16  Carolina Panthers              8-6   1521   +0.6   +3.4   -2.8   7.7  ▁▄▃▄▆▄▃▂▃▄▆▅▆█
@@ -145,15 +160,15 @@ Power ranking 2026
   21  Washington Commanders        6-7-1   1452   -2.4   -1.4   -0.9   6.5  ▆▃▅▂▂▁▄▂▄▆█▅▆▅
   22  Baltimore Ravens             4-9-1   1433   -2.5   -0.5   -2.0   5.6  █▆▇▇█▇▅▅▃▂▂▁▁▁
   23  New York Jets                  5-9   1402   -3.3   -2.0   -1.2   6.3  ▇▆▅▅▆▆▄▂▂▁▃▅▅█
-  24  Indianapolis Colts            4-10   1389   -3.5   -1.2   -2.2   5.2  ▆▅▆█▇▅▄▄▂▃▂▁▄▃
+  24  Indianapolis Colts            4-10   1389   -3.5   -1.3   -2.3   5.2  ▆▅▆█▇▅▄▄▂▃▂▁▄▃
   25  New Orleans Saints            4-10   1385   -3.8   -1.4   -2.4   5.3  ▆█▆▄▃▅▄▅▄▃▃▂▁▃
   26  Atlanta Falcons               4-10   1385   -3.9   -2.8   -1.1   4.6  ▆▃▆█▇▅▇▆▅▃▃▂▁▂
-  27  Las Vegas Raiders              5-9   1353   -4.5   +0.3   -4.8   5.4  ▂▆█▇▆▅▄▅▅▄▃▅▁▁
+  27  Las Vegas Raiders              5-9   1353   -4.5   +0.3   -4.9   5.4  ▂▆█▇▆▅▄▅▅▄▃▅▁▁
   28  Philadelphia Eagles           4-10   1355   -4.5   -3.6   -1.0   4.3  ██▇▇▆▅▄▃▂▃▃▃▁▁
   29  Los Angeles Chargers          2-12   1372   -4.8   -3.5   -1.3   4.0  █▆▆▆▅▄▄▃▄▃▂▁▃▃
   30  Tennessee Titans              3-11   1317   -6.5   -2.7   -3.8   4.6  █▆▅▅▂▇▅▅▃▂▁▅▅█
   31  Miami Dolphins                1-13   1296   -7.1   -5.5   -1.6   2.9  █▇▆▆▅▆▅▄▄▄▂▂▁▁
-  32  Arizona Cardinals             4-10   1303   -7.4   -2.5   -4.9   3.4  █▇▇▆▄▅▅▆▅▄▄▃▃▁
+  32  Arizona Cardinals             4-10   1303   -7.4   -2.5   -5.0   3.4  █▇▇▆▄▅▅▆▅▄▄▃▃▁
 
-  Ventaja de campo estimada: +1.0 pts · media de la liga 23.1 pts por equipo
+  Ventaja de campo estimada: +0.9 pts · media de la liga 23.1 pts por equipo
 ```

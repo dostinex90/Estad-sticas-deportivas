@@ -1,30 +1,28 @@
 # Bundesliga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-21 19:10 UTC_
+_Actualizado automáticamente: 2026-12-22 16:56 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(9 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
-
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
   2027-01-09 Stuttgart vs Augsburg                            59%   21%   20%    68%   65%  2-1
-  2027-01-09 Hamburg vs Leverkusen                            25%   24%   52%    62%   63%  1-1
+  2027-01-09 Hamburg vs Leverkusen                            24%   24%   52%    62%   62%  1-1
   2027-01-09 FC Koln vs Freiburg                              33%   26%   41%    59%   62%  1-1
   2027-01-09 Ein Frankfurt vs Schalke 04                      65%   20%   15%    65%   59%  2-1
-  2027-01-09 Hoffenheim vs Elversberg                         62%   21%   17%    66%   62%  2-1
-  2027-01-09 MGladbach vs Bayern Munich                       12%   17%   71%    71%   60%  1-2
+  2027-01-09 Hoffenheim vs Elversberg                         63%   20%   17%    67%   62%  2-1
+  2027-01-09 MGladbach vs Bayern Munich                       12%   17%   70%    70%   60%  1-2
   2027-01-09 Dortmund vs Mainz                                65%   20%   15%    64%   58%  2-1
-  2027-01-09 Werder Bremen vs Union Berlin                    48%   25%   27%    60%   62%  1-1
+  2027-01-09 Werder Bremen vs Union Berlin                    49%   25%   27%    60%   62%  1-1
   2027-01-09 Paderborn vs RB Leipzig                          22%   22%   55%    66%   64%  1-1
-  2027-01-13 Mainz vs Hoffenheim                              42%   25%   33%    62%   64%  1-1
+  2027-01-13 Mainz vs Hoffenheim                              42%   25%   33%    62%   65%  1-1
   2027-01-13 Freiburg vs Hamburg                              57%   23%   20%    61%   59%  1-1
   2027-01-13 Schalke 04 vs Werder Bremen                      35%   26%   39%    59%   62%  1-1
   2027-01-13 RB Leipzig vs Stuttgart                          49%   23%   28%    67%   67%  1-1
-  2027-01-13 Union Berlin vs Paderborn                        52%   24%   24%    60%   61%  1-1
-  2027-01-13 Bayern Munich vs Leverkusen                      67%   18%   14%    70%   62%  2-1
+  2027-01-13 Union Berlin vs Paderborn                        52%   24%   24%    61%   62%  1-1
+  2027-01-13 Bayern Munich vs Leverkusen                      67%   19%   14%    69%   61%  2-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
@@ -36,24 +34,24 @@ Clasificación general
 ═════════════════════
   #  Equipo         PJ   G   E   P   GF   GC   DG  Pts   PPP  Forma
 ────────────────────────────────────────────────────────────────────
-  1  Dortmund       13   9   3   1   23   11  +12   30  2.31  GGPGG
-  2  Leverkusen     13   9   1   3   32   19  +13   28  2.15  GGGGG
-  3  Freiburg       13   8   3   2   28   14  +14   27  2.08  GGEEG
-  4  Bayern Munich  13   7   5   1   32   13  +19   26  2.00  GEEGP
-  5  RB Leipzig     13   7   1   5   36   23  +13   22  1.69  GGEPP
-  6  Ein Frankfurt  13   5   5   3   22   25   -3   20  1.54  EGEGE
-  7  Werder Bremen  13   5   4   4   25   23   +2   19  1.46  PGEPP
-  8  Elversberg     13   6   1   6   26   27   -1   19  1.46  PPPGG
-  9  Augsburg       13   5   3   5   31   25   +6   18  1.38  PGGGP
- 10  Stuttgart      13   5   2   6   21   23   -2   17  1.31  GEEPG
- 11  FC Koln        13   4   4   5   20   18   +2   16  1.23  PEGPG
- 12  Mainz          13   5   1   7   25   28   -3   16  1.23  PPGGP
- 13  Hoffenheim     13   5   1   7   20   24   -4   16  1.23  GPPEG
- 14  Hamburg        13   5   1   7   13   28  -15   16  1.23  GPEGP
- 15  Paderborn      13   3   4   6   17   21   -4   13  1.00  EPGPP
- 16  Schalke 04     13   2   4   7    9   21  -12   10  0.77  PEPPG
- 17  Union Berlin   13   1   4   8   11   32  -21    7  0.54  PPPPP
- 18  MGladbach      13   1   3   9   18   34  -16    6  0.46  PPEPE
+  1  Leverkusen     14  10   1   3   36   20  +16   31  2.21  GGGGG
+  2  Freiburg       14   9   3   2   30   15  +15   30  2.14  GEEGG
+  3  Dortmund       14   9   3   2   23   13  +10   30  2.14  GPGGP
+  4  Bayern Munich  14   8   5   1   34   13  +21   29  2.07  EEGPG
+  5  RB Leipzig     14   8   1   5   38   23  +15   25  1.79  GEPPG
+  6  Augsburg       14   6   3   5   34   27   +7   21  1.50  GGGPG
+  7  Elversberg     14   6   2   6   27   28   -1   20  1.43  PPGGE
+  8  Ein Frankfurt  14   5   5   4   23   29   -6   20  1.43  GEGEP
+  9  Hoffenheim     14   6   1   7   25   25   +0   19  1.36  PPEGG
+ 10  Werder Bremen  14   5   4   5   25   25   +0   19  1.36  GEPPP
+ 11  FC Koln        14   4   5   5   22   20   +2   17  1.21  EGPGE
+ 12  Mainz          14   5   2   7   27   30   -3   17  1.21  PGGPE
+ 13  Stuttgart      14   5   2   7   22   25   -3   17  1.21  EEPGP
+ 14  Hamburg        14   5   2   7   14   29  -15   17  1.21  PEGPE
+ 15  Paderborn      14   3   4   7   19   24   -5   13  0.93  PGPPP
+ 16  Schalke 04     14   3   4   7   11   22  -11   13  0.93  EPPGG
+ 17  Union Berlin   14   1   4   9   12   37  -25    7  0.50  PPPPP
+ 18  MGladbach      14   1   3  10   19   36  -17    6  0.43  PEPEP
 ```
 
 ## Ranking de fuerza
@@ -65,22 +63,22 @@ Ranking de fuerza
   DG esp.: diferencia de goles esperada por partido contra un rival medio en campo neutral.
 
    #  Equipo           Elo  Ataque  Defensa  DG esp.  Tendencia Elo
-   1  Bayern Munich   1729    1.60     0.74    +1.45  ▃▅▆▅▆█▇█▆▅▆▁
-   2  Dortmund        1677    1.02     0.71    +0.52  ▁▃▆▄▃▄▅▇█▄▅▇
-   3  Leverkusen      1615    1.22     0.89    +0.56  ▂▂▄▅▆▃▁▂▄▅▆█
-   4  Freiburg        1569    0.97     0.82    +0.25  ▁▃▃▄▃▂▃▄▆▆▆█
-   5  RB Leipzig      1568    1.32     1.00    +0.54  ▁▃▁▃▂▃▅▆██▅▂
-   6  Stuttgart       1563    1.19     1.02    +0.28  █▆▄▇▄▁▅▆▆▅▁▂
-   7  Hoffenheim      1524    1.04     0.93    +0.18  ▆█▆▃▅█▅▆▅▁▂▅
-   8  Elversberg      1518    1.12     1.02    +0.17  █▇▇▅▇▅▇▆▅▁▄█
-   9  Augsburg        1513    1.15     1.04    +0.18  ▇▇▅▆▅▄▂▁▃▇█▇
-  10  Ein Frankfurt   1502    1.05     1.03    +0.03  ▁▄▄▂▃▃▄▅▆▇██
-  11  Mainz           1473    0.98     1.06    -0.13  █▅▇▅▇▅▃▃▁▂▅▃
-  12  Paderborn       1472    0.85     1.09    -0.41  ▆▄█▄▄▆▆▆▂▇▇▁
-  13  Schalke 04      1460    0.69     1.14    -0.77  ▆██▇▆▆▄▃▄▂▁▃
-  14  FC Koln         1452    0.96     0.96    -0.01  ▃▃▂▃▂▂▂▁▂▆▄█
-  15  Werder Bremen   1451    0.97     0.99    -0.03  ▁▁▃▃▃▅▇▆██▇▅
-  16  Hamburg         1435    0.84     1.02    -0.30  ▃▁▃▆█▆▄▇▄▅▇▃
-  17  MGladbach       1408    0.89     1.21    -0.53  █▆▄▃▂▄▄▂▁▂▁▁
-  18  Union Berlin    1392    0.77     1.06    -0.49  █▆▅▇▇██▆▄▃▂▁
+   1  Bayern Munich   1732    1.58     0.73    +1.43  ▅▆▅▆█▇█▆▅▆▁▂
+   2  Dortmund        1660    0.99     0.72    +0.45  ▂▆▃▂▃▅▆█▃▅▇▁
+   3  Leverkusen      1624    1.23     0.88    +0.58  ▂▃▄▅▃▁▂▃▅▅▇█
+   4  RB Leipzig      1585    1.33     0.97    +0.61  ▃▁▃▂▃▅▆██▅▂▄
+   5  Freiburg        1577    0.98     0.82    +0.27  ▂▂▃▂▁▂▄▅▅▅▇█
+   6  Stuttgart       1555    1.18     1.03    +0.26  ▇▅█▅▂▆▇▇▆▂▃▁
+   7  Hoffenheim      1539    1.09     0.93    +0.27  █▆▃▅█▅▆▅▁▂▅▇
+   8  Augsburg        1520    1.14     1.06    +0.14  ▇▅▆▅▄▂▁▃▆█▇█
+   9  Elversberg      1514    1.10     1.01    +0.17  ▇█▆▇▅▇▇▅▁▄█▇
+  10  Ein Frankfurt   1493    1.04     1.04    +0.00  ▃▃▁▂▂▄▄▆▇██▆
+  11  Mainz           1471    0.98     1.06    -0.13  ▆█▆█▆▄▃▁▂▆▃▃
+  12  Schalke 04      1467    0.68     1.15    -0.78  ██▇▆▆▄▃▄▂▁▃▄
+  13  Paderborn       1465    0.89     1.09    -0.34  ▅█▅▅▇▇▆▄█▇▃▁
+  14  FC Koln         1454    0.96     0.96    -0.01  ▃▂▃▂▂▂▁▂▆▄██
+  15  Werder Bremen   1448    0.97     0.98    -0.02  ▁▂▃▃▅▇▆██▇▅▄
+  16  Hamburg         1438    0.83     1.02    -0.30  ▁▃▆█▆▄▇▄▅▇▃▄
+  17  MGladbach       1401    0.90     1.20    -0.51  █▆▄▃▆▆▃▃▃▂▂▁
+  18  Union Berlin    1377    0.76     1.11    -0.58  ▆▆▇███▇▅▄▃▃▁
 ```
