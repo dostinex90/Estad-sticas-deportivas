@@ -1,6 +1,6 @@
 # Premier League: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-23 16:43 UTC_
+_Actualizado automáticamente: 2026-12-24 16:37 UTC_
 
 ## Pronósticos de los próximos partidos
 

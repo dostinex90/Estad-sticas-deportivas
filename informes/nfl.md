@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-23 16:43 UTC_
+_Actualizado automáticamente: 2026-12-24 16:37 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -8,26 +8,28 @@ _Actualizado automáticamente: 2026-12-23 16:43 UTC_
 Pronósticos semana 16 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  HOU @ PHI   2026-12-24         36.0%      +4.4      +7.0   +2.6   41.2     36.5   +0.0
+  HOU @ PHI   2026-12-24         33.3%      +5.3      +6.5   +1.2   41.2     35.5   -0.9
   GB @ CHI    2026-12-25         67.5%      -5.6      -3.5   +2.1   48.6     48.5   +0.0
   BUF @ DEN   2026-12-25         43.3%      +2.1      +3.0   +0.9   50.8     52.5   +0.0
-  LA @ SEA    2026-12-25         64.3%      -4.5      -3.5   +1.0   38.7     40.5   +0.0
-  CIN @ IND   2026-12-26         33.5%      +5.2      +7.0   +1.8   51.6     53.5   +0.0
+  LA @ SEA    2026-12-25         64.3%      -4.5      -3.5   +1.0   38.7     39.5   +0.0
+  CIN @ IND   2026-12-26         33.5%      +5.2      +7.5   +2.3   51.6     53.5   +0.0
   WAS @ MIN   2026-12-26         73.7%      -7.8      -7.0   +0.8   37.0     42.5   +0.0
   TB @ ATL    2026-12-27         41.3%      +2.7      +3.0   +0.3   43.6     42.5   +0.0
-  CLE @ BAL   2026-12-27         65.7%      -5.0      -3.0   +2.0   41.7     40.5   +0.0
+  CLE @ BAL   2026-12-27         65.7%      -5.0      -3.0   +2.0   41.7     41.5   +0.0
   JAX @ DAL   2026-12-27         29.3%      +6.7      +3.5   -3.2   55.2     54.5   +0.0
-  SF @ KC     2026-12-27         44.4%      +1.7      +3.0   +1.3   45.8     46.5   +0.0
-  TEN @ LV    2026-12-27         61.8%      -3.7      -2.5   +1.2   52.5     51.5   +0.0
+  SF @ KC     2026-12-27         44.4%      +1.7      +3.0   +1.3   45.8     47.5   +0.0
+  TEN @ LV    2026-12-27         61.8%      -3.7      -3.0   +0.7   52.5     51.5   +0.0
   LAC @ MIA   2026-12-27         47.9%      +0.6      +4.5   +3.9   40.1     41.5   +0.0
-  ARI @ NO    2026-12-27         62.0%      -3.7      -6.0   -2.3   49.6     44.5   +0.0
-  NE @ NYJ    2026-12-27         49.3%      +0.2      -1.5   -1.7   44.2     40.5   +0.0
+  ARI @ NO    2026-12-27         62.0%      -3.7      -6.5   -2.8   49.6     44.5   +0.0
+  NE @ NYJ    2026-12-27         49.3%      +0.2      -3.0   -3.2   44.2     41.5   +0.0
   CAR @ PIT   2026-12-27         40.9%      +2.8      +3.0   +0.2   47.4     42.5   +0.0
-  NYG @ DET   2026-12-28         74.7%      -8.1      -5.5   +2.6   51.0     50.5   +0.0
+  NYG @ DET   2026-12-28         74.7%      -8.1      -6.0   +2.1   51.0     50.5   +0.0
 
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
   Bajas = puntos que gana (+) o pierde (−) el local por los lesionados de ambos equipos (parte oficial).
+    HOU @ PHI    bajas PHI: Darius Cooper (WR) -0.7, Will Shipley (RB) -0.4, Riq Woolen (CB) -0.4
+    HOU @ PHI    bajas HOU: Henry To'oTo'o (LB) -0.7
 ```
 
 ## Probabilidades de playoffs
