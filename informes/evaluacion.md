@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-12-24 16:37 UTC_
+_Actualizado automáticamente: 2026-12-25 16:40 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -147,20 +147,20 @@ Validación histórica del modelo (sin mirar el futuro)
 ```
 Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ══════════════════════════════════════════════════════════════════
-  Partidos evaluados: 222
-  Acierto ganador (combinado)        █████████████░░░░░░░  67.1%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.6%
-  Acierto ganador (solo ratings)     ████████████░░░░░░░░  60.8%
-  Acierto del favorito del mercado   █████████████░░░░░░░  67.1%
-  Brier score: 0.209 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.605
-  Error medio del margen: 9.51 pts · del total: 11.12 pts
+  Partidos evaluados: 223
+  Acierto ganador (combinado)        █████████████░░░░░░░  67.3%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  62.8%
+  Acierto ganador (solo ratings)     ████████████░░░░░░░░  61.0%
+  Acierto del favorito del mercado   █████████████░░░░░░░  67.3%
+  Brier score: 0.209 (0.25 = lanzar una moneda; menor es mejor) · log-loss 0.604
+  Error medio del margen: 9.47 pts · del total: 11.12 pts
 
 ── Frente a las casas de apuestas ──────────────────────────────
-  Error medio del margen: modelo 9.51 pts vs mercado 9.40 pts
-  Acierto contra el spread           ███████████░░░░░░░░░  54.4%  (215)
+  Error medio del margen: modelo 9.47 pts vs mercado 9.37 pts
+  Acierto contra el spread           ███████████░░░░░░░░░  54.6%  (216)
   ATS con diferencia ≥3 pts          ██████████░░░░░░░░░░  50.0%  (50)
-  Error medio del total: modelo 11.12 vs mercado 10.36
-  Acierto over/under                 █████████░░░░░░░░░░░  44.1%  (222)
+  Error medio del total: modelo 11.12 vs mercado 10.34
+  Acierto over/under                 █████████░░░░░░░░░░░  43.9%  (223)
   Para ganar apostando a -110 hace falta acertar más del 52.4% contra el spread.
 ```
 
