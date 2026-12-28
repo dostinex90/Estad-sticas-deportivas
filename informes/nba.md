@@ -1,38 +1,32 @@
 # NBA: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-27 16:20 UTC_
+_Actualizado automáticamente: 2026-12-28 20:10 UTC_
 
 ## Pronósticos de los próximos días
 
 ```
-Pronósticos NBA 2026-27 — 2026-12-27 a 2026-12-29
+Pronósticos NBA 2026-27 — 2026-12-28 a 2026-12-30
 ═════════════════════════════════════════════════
   Fecha       Partido        Prob. local   Spread   Total  Marcador  Jug.  Notas
-  2026-12-27  OKC @ HOU            71.4%     -5.6   225.0   110-115  +0.9  bajas OKC: Ajay Mitchell (+1.2) · bajas HOU: Jabari Smith Jr. (+0.8)
-  2026-12-27  WSH @ CLE            86.5%    -11.0   233.3   111-122  +2.6  visitante en días seguidos · bajas WSH: Anthony Davis (+2.7), Kyshawn George (+0.9) · bajas CLE: Jaylon Tyson (+0.4), Tyrese Proctor (+0.3)
-  2026-12-27  CHA @ MIA            77.1%     -7.4   225.3   109-116  +3.0  visitante en días seguidos · bajas CHA: Coby White (+1.1), Moussa Diabate (+1.1), Grayson Allen (+0.9)
-  2026-12-27  BKN @ NY             80.4%     -8.6   214.7   103-112  -1.3  visitante en días seguidos · bajas BKN: Michael Porter Jr. (+1.4) · bajas NY: Landry Shamet (+0.4)
-  2026-12-27  MIL @ ORL            78.0%     -7.7   223.0   108-115  -0.3  local en días seguidos · bajas MIL: Tyler Herro (+1.6), Jaime Jaquez Jr. (+1.0) · bajas ORL: Franz Wagner (+2.0), Goga Bitadze (+0.8)
-  2026-12-27  UTAH @ SAC           51.4%     -0.4   230.8   115-116  +0.4  visitante en días seguidos · bajas UTAH: Jusuf Nurkic (+0.9), Darryn Peterson (+0.8) · bajas SAC: Keegan Murray (+0.5)
-  2026-12-27  POR @ DET            62.7%     -3.2   219.8   108-112  -1.1  bajas DET: Jalen Duren (+1.7)
-  2026-12-27  ATL @ SA             85.5%    -10.6   220.4   105-115  +2.4  visitante en días seguidos · bajas ATL: Jalen Johnson (+1.9), Aaron Wiggins (+0.6) · bajas SA: De'Aaron Fox (+1.4), Keldon Johnson (+0.8)
-  2026-12-27  IND @ DEN            72.7%     -6.0   231.6   113-119  -0.0  visitante en días seguidos · bajas IND: Tyrese Haliburton (+1.9), Quenton Jackson (+0.6) · bajas DEN: Aaron Gordon (+1.0), Rui Hachimura (+0.7)
-  2026-12-27  MIN @ GS             48.6%     +0.4   225.6   113-113  +2.2  bajas MIN: Jonathan Kuminga (+1.0), Bones Hyland (+0.8), Terrence Shannon Jr. (+0.6) · bajas GS: De'Anthony Melton (+0.6)
-  2026-12-27  PHI @ LAC            29.3%     +5.4   223.1   114-109  -1.3  local en días seguidos · bajas PHI: Joel Embiid (+2.4) · bajas LAC: Darius Garland (+1.4), Rui Hachimura (+0.7), Derrick Jones Jr. (+0.6), Kris Dunn (+0.3)
-  2026-12-27  MEM @ LAL            56.1%     -1.5   226.7   113-114  -2.5  visitante en días seguidos · bajas MEM: Ty Jerome (+1.6) · bajas LAL: Luka Doncic (+3.4)
-  2026-12-28  NO @ TOR             67.4%     -4.5   228.1   112-116  -2.2  bajas NO: Trey Murphy III (+1.5) · bajas TOR: Scottie Barnes (+2.0), Jamison Battle (+0.4)
-  2026-12-28  CLE @ BOS            86.6%    -11.1   224.3   107-118  +0.1  visitante en días seguidos · bajas CLE: Jaylon Tyson (+0.4), Tyrese Proctor (+0.3) · bajas BOS: Devin Carter (+0.4)
-  2026-12-28  GS @ PHX             63.7%     -3.5   225.6   111-115  -0.7  visitante en días seguidos · bajas GS: De'Anthony Melton (+0.6) · bajas PHX: Dillon Brooks (+0.7)
-  2026-12-28  MIN @ DEN            61.5%     -2.9   229.8   113-116  +1.8  bajas MIN: Jonathan Kuminga (+1.0), Bones Hyland (+0.8), Terrence Shannon Jr. (+0.6) · bajas DEN: Aaron Gordon (+1.0), Rui Hachimura (+0.7)
-  2026-12-29  CHI @ ATL            58.8%     -2.2   234.6   116-118  -3.9  bajas CHI: Jalen Smith (+1.1) · bajas ATL: Jalen Johnson (+1.9), Aaron Wiggins (+0.6)
-  2026-12-29  ORL @ CHA            48.6%     +0.3   211.0   106-105  -1.0  bajas ORL: Franz Wagner (+2.0), Goga Bitadze (+0.8) · bajas CHA: Coby White (+1.1), Moussa Diabate (+1.1), Grayson Allen (+0.9)
-  2026-12-29  LAC @ IND            79.2%     -8.1   225.0   108-117  +1.9  bajas LAC: Darius Garland (+1.4), Rui Hachimura (+0.7), Derrick Jones Jr. (+0.6), Kris Dunn (+0.3) · bajas IND: Tyrese Haliburton (+1.9), Quenton Jackson (+0.6)
-  2026-12-29  MIA @ DAL            55.6%     -1.4   235.6   117-118  -1.0  bajas DAL: Kyrie Irving (+1.6), P.J. Washington (+0.8)
-  2026-12-29  SA @ MEM             40.7%     +2.3   218.4   110-108  +0.8  bajas SA: De'Aaron Fox (+1.4), Keldon Johnson (+0.8) · bajas MEM: Ty Jerome (+1.6)
-  2026-12-29  MIL @ OKC            89.8%    -12.7   228.2   108-120  +0.7  bajas MIL: Tyler Herro (+1.6), Jaime Jaquez Jr. (+1.0) · bajas OKC: Ajay Mitchell (+1.2)
-  2026-12-29  BKN @ POR            70.8%     -5.5   222.5   109-114  -1.2  bajas BKN: Michael Porter Jr. (+1.4)
-  2026-12-29  PHI @ SAC            34.4%     +4.0   224.9   114-110  +2.1  bajas PHI: Joel Embiid (+2.4) · bajas SAC: Keegan Murray (+0.5)
-  2026-12-29  HOU @ LAL            36.3%     +3.5   228.2   116-112  -2.1  bajas HOU: Jabari Smith Jr. (+0.8) · bajas LAL: Luka Doncic (+3.4)
+  2026-12-28  NO @ TOR             67.4%     -4.5   228.2   112-116  -2.2  bajas NO: Trey Murphy III (+1.5) · bajas TOR: Scottie Barnes (+2.0), Jamison Battle (+0.4)
+  2026-12-28  CLE @ BOS            85.8%    -10.7   224.1   107-117  -0.1  visitante en días seguidos · bajas CLE: Jaylon Tyson (+0.4) · bajas BOS: Devin Carter (+0.4)
+  2026-12-28  GS @ PHX             63.7%     -3.5   225.3   111-114  -0.6  visitante en días seguidos · bajas GS: De'Anthony Melton (+0.6) · bajas PHX: Dillon Brooks (+0.7)
+  2026-12-28  MIN @ DEN            62.4%     -3.2   229.3   113-116  +1.5  bajas MIN: Bones Hyland (+0.8), Donte DiVincenzo (+0.7), Terrence Shannon Jr. (+0.6) · bajas DEN: Aaron Gordon (+1.0), Rui Hachimura (+0.7)
+  2026-12-29  CHI @ ATL            57.3%     -1.8   234.7   116-118  -3.8  bajas CHI: Jalen Smith (+1.1) · bajas ATL: Jalen Johnson (+1.9), Aaron Wiggins (+0.6)
+  2026-12-29  ORL @ CHA            48.3%     +0.4   211.2   106-105  -1.2  bajas ORL: Franz Wagner (+2.0), Goga Bitadze (+0.8) · bajas CHA: Naz Reid (+1.1), Coby White (+1.1), Moussa Diabate (+1.1)
+  2026-12-29  LAC @ IND            74.1%     -6.5   225.3   109-116  +0.6  bajas LAC: Darius Garland (+1.4), Brandon Ingram (+1.3), Rui Hachimura (+0.7), Derrick Jones Jr. (+0.6) · bajas IND: Tyrese Haliburton (+1.9), Pascal Siakam (+1.8), Aaron Nesmith (+0.7)
+  2026-12-29  MIA @ DAL            57.2%     -1.8   236.4   117-119  -1.0  bajas DAL: Kyrie Irving (+1.6), P.J. Washington (+0.8)
+  2026-12-29  SA @ MEM             50.0%     -0.0   218.1   109-109  +3.9  bajas SA: Victor Wembanyama (+3.4), De'Aaron Fox (+1.4)
+  2026-12-29  MIL @ OKC            78.3%     -7.8   227.6   110-118  -5.1  bajas MIL: Jaime Jaquez Jr. (+1.0), Kyle Kuzma (+0.8) · bajas OKC: Shai Gilgeous-Alexander (+3.4), Ajay Mitchell (+1.2), Isaiah Hartenstein (+1.2), Alex Caruso (+0.6)
+  2026-12-29  BKN @ POR            71.4%     -5.6   222.2   108-114  -1.1  bajas BKN: Michael Porter Jr. (+1.4)
+  2026-12-29  PHI @ SAC            33.2%     +4.4   225.7   115-111  +1.8  bajas PHI: LeBron James (+2.2) · bajas SAC: Keegan Murray (+0.5)
+  2026-12-29  HOU @ LAL            37.0%     +3.3   227.4   115-112  -2.9  bajas LAL: Luka Doncic (+3.4)
+  2026-12-30  NO @ DET             78.7%     -7.9   225.1   109-117  -3.1  bajas NO: Trey Murphy III (+1.5) · bajas DET: Jalen Duren (+1.7), John Collins (+0.9)
+  2026-12-30  WSH @ TOR            69.6%     -5.1   225.5   110-115  -1.4  bajas WSH: Kyshawn George (+0.9) · bajas TOR: Scottie Barnes (+2.0), Jamison Battle (+0.4)
+  2026-12-30  BOS @ CHI            20.9%     +8.1   226.4   117-109  +0.6  local en días seguidos · bajas BOS: Devin Carter (+0.4) · bajas CHI: Jalen Smith (+1.1)
+  2026-12-30  PHI @ PHX            62.0%     -3.1   224.3   111-114  +0.1  visitante en días seguidos · bajas PHI: LeBron James (+2.2) · bajas PHX: Dillon Brooks (+0.7)
+  2026-12-30  NY @ UTAH            34.3%     +4.0   221.6   113-109  +1.0  bajas UTAH: Jusuf Nurkic (+0.9), Darryn Peterson (+0.8)
+  2026-12-30  HOU @ GS             37.0%     +3.3   226.3   115-111  -0.4  visitante en días seguidos · bajas GS: De'Anthony Melton (+0.6)
 
   Spread desde el punto de vista del local (negativo = local favorito). Jug.: ajuste por jugadores
   disponibles, en puntos para el local. Bajas: jugadores importantes que no jugaron el último partido
@@ -42,44 +36,44 @@ Pronósticos NBA 2026-27 — 2026-12-27 a 2026-12-29
 ## Probabilidades de playoffs y de título
 
 ```
-Simulación de la temporada 2026-27 (2000 simulaciones, 765 partidos pendientes)
+Simulación de la temporada 2026-27 (2000 simulaciones, 753 partidos pendientes)
 ═══════════════════════════════════════════════════════════════════════════════
 
 ── Este ────────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                         Top 6      1º   Final  Campeón
-  Boston Celtics                   61.4  ████████████████████ 100.0%  100.0%   89.3%   60.2%    35.5%
-  Detroit Pistons                  50.3  ███████████████████░  96.8%   91.5%    4.2%   12.2%     4.2%
-  Atlanta Hawks                    49.4  ███████████████████░  95.5%   88.9%    3.4%    8.6%     3.4%
-  Miami Heat                       46.3  █████████████████░░░  85.2%   71.2%    1.2%    2.9%     0.8%
-  New York Knicks                  44.8  █████████████████░░░  84.5%   65.2%    0.7%    6.4%     2.5%
-  Philadelphia 76ers               45.8  █████████████████░░░  82.8%   66.6%    0.9%    2.3%     0.5%
-  Orlando Magic                    42.7  ██████████████░░░░░░  71.5%   46.1%    0.2%    2.2%     0.7%
-  Indiana Pacers                   39.0  ██████████░░░░░░░░░░  47.8%   22.1%    0.1%    1.6%     0.3%
-  Cleveland Cavaliers              39.1  █████████░░░░░░░░░░░  46.5%   20.5%    0.1%    1.7%     0.4%
-  Toronto Raptors                  36.3  ██████░░░░░░░░░░░░░░  30.1%    9.3%    0.0%    0.7%     0.1%
-  Charlotte Hornets                36.4  ██████░░░░░░░░░░░░░░  28.8%    9.4%    0.0%    0.8%     0.2%
-  Chicago Bulls                    36.0  █████░░░░░░░░░░░░░░░  23.9%    7.8%    0.0%    0.3%     0.1%
-  Brooklyn Nets                    30.8  █░░░░░░░░░░░░░░░░░░░   5.0%    1.1%    0.0%    0.1%     0.1%
-  Washington Wizards               28.8  ░░░░░░░░░░░░░░░░░░░░   1.5%    0.3%    0.0%    0.0%     0.0%
-  Milwaukee Bucks                  19.7  ░░░░░░░░░░░░░░░░░░░░   0.1%    0.0%    0.0%    0.0%     0.0%
+  Boston Celtics                   61.2  ████████████████████ 100.0%  100.0%   90.2%   61.0%    34.0%
+  Detroit Pistons                  50.9  ████████████████████  97.5%   92.7%    4.7%   12.0%     4.0%
+  Atlanta Hawks                    47.9  ██████████████████░░  91.0%   80.3%    1.8%    5.9%     1.5%
+  New York Knicks                  45.1  █████████████████░░░  87.1%   66.6%    0.8%    8.5%     2.8%
+  Philadelphia 76ers               46.3  █████████████████░░░  84.5%   70.1%    1.3%    2.0%     0.4%
+  Miami Heat                       45.4  █████████████████░░░  83.0%   66.1%    0.7%    2.6%     0.9%
+  Orlando Magic                    43.2  ██████████████░░░░░░  72.0%   50.0%    0.5%    2.8%     0.7%
+  Cleveland Cavaliers              40.1  ███████████░░░░░░░░░  53.1%   26.1%    0.0%    1.8%     0.5%
+  Indiana Pacers                   38.3  ████████░░░░░░░░░░░░  39.9%   17.2%    0.0%    0.9%     0.2%
+  Charlotte Hornets                37.5  ███████░░░░░░░░░░░░░  34.0%   11.5%    0.0%    1.1%     0.0%
+  Toronto Raptors                  36.5  ██████░░░░░░░░░░░░░░  29.5%   10.7%    0.0%    0.9%     0.2%
+  Chicago Bulls                    35.9  █████░░░░░░░░░░░░░░░  23.0%    7.9%    0.0%    0.4%     0.1%
+  Brooklyn Nets                    30.4  █░░░░░░░░░░░░░░░░░░░   4.2%    0.8%    0.0%    0.1%     0.0%
+  Washington Wizards               28.0  ░░░░░░░░░░░░░░░░░░░░   1.4%    0.1%    0.0%    0.0%     0.0%
+  Milwaukee Bucks                  19.0  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
 
 ── Oeste ───────────────────────────────────────────────────────
   Equipo                     Vict. esp.  Playoffs                         Top 6      1º   Final  Campeón
-  San Antonio Spurs                62.1  ████████████████████ 100.0%   99.7%   62.9%   43.6%    26.5%
-  Houston Rockets                  58.6  ████████████████████  99.6%   98.4%   30.1%   24.5%    12.6%
-  Los Angeles Lakers               52.3  ███████████████████░  93.2%   81.7%    3.6%    6.6%     2.7%
-  Minnesota Timberwolves           50.1  ██████████████████░░  89.1%   72.1%    1.2%    6.9%     3.0%
-  Oklahoma City Thunder            48.1  ████████████████░░░░  82.4%   57.3%    0.2%    6.6%     2.6%
-  Memphis Grizzlies                48.1  ████████████████░░░░  82.0%   59.7%    0.5%    3.5%     1.2%
-  Denver Nuggets                   48.2  ████████████████░░░░  81.8%   57.0%    1.0%    4.5%     1.4%
-  Dallas Mavericks                 46.4  ██████████████░░░░░░  69.0%   40.2%    0.4%    1.8%     0.6%
-  Portland Trail Blazers           43.7  ███████████░░░░░░░░░  55.9%   22.1%    0.1%    1.4%     0.4%
-  Phoenix Suns                     39.9  ██████░░░░░░░░░░░░░░  29.0%    7.5%    0.0%    0.5%     0.2%
-  Golden State Warriors            37.9  ████░░░░░░░░░░░░░░░░  17.8%    4.3%    0.0%    0.4%     0.1%
-  Utah Jazz                        25.9  ░░░░░░░░░░░░░░░░░░░░   0.2%    0.0%    0.0%    0.0%     0.0%
-  LA Clippers                      24.0  ░░░░░░░░░░░░░░░░░░░░   0.1%    0.0%    0.0%    0.0%     0.0%
-  New Orleans Pelicans             21.4  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
-  Sacramento Kings                 16.5  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
+  San Antonio Spurs                63.3  ████████████████████ 100.0%   99.9%   79.3%   47.9%    30.1%
+  Houston Rockets                  56.6  ████████████████████  98.9%   96.0%   13.2%   19.3%     9.4%
+  Los Angeles Lakers               53.5  ███████████████████░  94.8%   86.2%    4.1%    6.9%     3.2%
+  Oklahoma City Thunder            49.6  ██████████████████░░  88.8%   68.0%    0.9%    9.2%     4.7%
+  Minnesota Timberwolves           49.2  ██████████████████░░  88.3%   67.7%    0.9%    6.0%     2.8%
+  Denver Nuggets                   49.1  █████████████████░░░  85.4%   62.7%    0.8%    4.9%     2.7%
+  Memphis Grizzlies                47.3  ████████████████░░░░  77.6%   50.9%    0.5%    2.5%     0.9%
+  Dallas Mavericks                 46.2  ██████████████░░░░░░  67.7%   38.9%    0.4%    1.6%     0.4%
+  Portland Trail Blazers           43.1  ██████████░░░░░░░░░░  50.3%   19.1%    0.0%    1.1%     0.3%
+  Phoenix Suns                     39.6  █████░░░░░░░░░░░░░░░  25.6%    6.3%    0.0%    0.5%     0.2%
+  Golden State Warriors            39.0  ████░░░░░░░░░░░░░░░░  22.2%    4.5%    0.0%    0.1%     0.1%
+  Utah Jazz                        26.5  ░░░░░░░░░░░░░░░░░░░░   0.4%    0.0%    0.0%    0.0%     0.0%
+  LA Clippers                      23.4  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
+  New Orleans Pelicans             21.6  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
+  Sacramento Kings                 16.1  ░░░░░░░░░░░░░░░░░░░░   0.0%    0.0%    0.0%    0.0%     0.0%
 
   Playoffs incluye pasar el play-in (puestos 7-10). Desempates simplificados.
   Final = llegar a las Finales de la NBA. Lesiones y traspasos futuros no se tienen en cuenta.
@@ -94,42 +88,42 @@ Clasificación por conferencias 2026-27
 ── Este ────────────────────────────────────────────────────────
    Equipo  Récord   PCT   PF/p   PC/p  DIF/p   Local  Visit.   Conf.  Racha  Últ.10
  1 BOS       23-8  .742  114.2  103.9  +10.3    13-2    10-6    19-3    G11  GGGGGGGGGG
- 2 MIA      20-11  .645  117.4  117.2   +0.2    13-4     7-7    13-6     P2  PGGGPGGGPP
- 3 PHI      20-11  .645  110.8  112.1   -1.3    11-6     9-5    16-8     G1  GGPPPPGPPG
- 4 ATL      18-12  .600  114.0  111.4   +2.6     8-7    10-5    15-6     P1  PGPGPGGPGP
- 5 DET      18-13  .581  111.4  108.3   +3.1     7-7    11-6   13-11     G1  PGPPPGPGPG
- 6 ORL      16-14  .533  109.1  108.4   +0.7     4-9    12-5   12-11     G1  GPGGPGPGPG
+ 2 PHI      21-11  .656  111.0  112.2   -1.2    11-6    10-5    16-8     G2  GPPPPGPPGG
+ 3 MIA      20-12  .625  117.6  117.6   +0.0    13-5     7-7    13-7     P3  GGGPGGGPPP
+ 4 DET      19-13  .594  111.2  107.9   +3.2     8-7    11-6   13-11     G2  GPPPGPGPGG
+ 5 ATL      18-13  .581  113.4  112.1   +1.3     8-7    10-6    15-6     P2  GPGPGGPGPP
+ 6 ORL      17-14  .548  109.2  107.9   +1.3     5-9    12-5   13-11     G2  PGGPGPGPGG
   ······································································
- 7 NY       15-16  .484  108.6  106.8   +1.8     7-8     8-8   11-14     P4  PPGPGGPPPP
- 8 IND      14-17  .452  113.9  112.7   +1.2     6-8     8-9    7-11     G2  GGPGGPGPGG
- 9 CLE      14-17  .452  115.3  116.8   -1.5     9-8     5-9   11-12     G3  GPPPPGPGGG
+ 7 NY       16-16  .500  108.8  106.8   +2.0     8-8     8-8   12-14     G1  PGPGGPPPPG
+ 8 CLE      15-17  .469  115.6  116.4   -0.9    10-8     5-9   12-12     G4  PPPPGPGGGG
+ 9 IND      14-18  .438  113.5  113.1   +0.4     6-8    8-10    7-11     P1  GPGGPGPGGP
 10 CHI      13-18  .419  115.5  118.7   -3.2    6-10     7-8    9-15     P1  PGGPGGPPGP
   ······································································
-11 CHA      12-18  .400  105.0  108.6   -3.6     8-9     4-9   10-13     G3  PPGGGGPGGG
+11 CHA      13-18  .419  105.8  109.1   -3.3     8-9     5-9   11-13     G4  PGGGGPGGGG
 12 TOR      12-19  .387  110.4  111.8   -1.4     7-8    5-11    8-10     P3  GGPPPGGPPP
-13 BKN      12-19  .387  109.9  114.0   -4.1    5-11     7-8    7-13     G1  GGPGPPGGPG
-14 WSH      12-20  .375  109.3  115.0   -5.7     7-9    5-11   11-17     G1  GGPPPGPGPG
-15 MIL       5-27  .156  109.2  119.9  -10.7    4-13    1-14    3-15     P9  GPPPPPPPPP
+13 BKN      12-20  .375  109.8  114.1   -4.2    5-11     7-9    7-14     P1  GPGPPGGPGP
+14 WSH      12-21  .364  109.2  115.2   -6.1     7-9    5-12   11-18     P1  GPPPGPGPGP
+15 MIL       5-28  .152  108.7  119.7  -11.0    4-13    1-15    3-16    P10  PPPPPPPPPP
 
 ── Oeste ───────────────────────────────────────────────────────
    Equipo  Récord   PCT   PF/p   PC/p  DIF/p   Local  Visit.   Conf.  Racha  Últ.10
- 1 SA        27-6  .818  114.9  105.2   +9.7    12-4    15-2    19-3     G4  GGGGGPGGGG
- 2 LAL       23-8  .742  116.7  112.8   +3.9    10-5    13-3    16-7     P2  GGPGGGGGPP
- 3 HOU       22-8  .733  118.2  109.0   +9.2    14-2     8-6    12-4     G1  GGGGPPGGPG
- 4 MEM      22-11  .667  115.7  108.5   +7.2     9-8    13-3    14-8     G3  GPGGGPPGGG
- 5 MIN      21-11  .656  115.3  108.6   +6.7    10-8    11-3    15-8     P1  GGPGGPPPGP
+ 1 SA        28-6  .824  115.4  104.9  +10.4    13-4    15-2    19-3     G5  GGGGPGGGGG
+ 2 LAL       24-8  .750  116.5  112.4   +4.1    11-5    13-3    17-7     G1  GPGGGGGPPG
+ 3 HOU       22-9  .710  117.7  109.4   +8.4    14-3     8-6    12-5     P1  GGGPPGGPGP
+ 4 MEM      22-12  .647  115.2  108.5   +6.6     9-8    13-4    14-9     P1  PGGGPPGGGP
+ 5 MIN      21-12  .636  114.9  108.5   +6.4    10-8    11-4    15-9     P2  GPGGPPPGPP
  6 DAL      19-11  .633  114.4  111.8   +2.7    11-5     8-6    12-6     G4  PPGGGPGGGG
   ······································································
- 7 DEN      17-12  .586  116.1  114.6   +1.5     5-6    12-6    13-8     G3  PGPGGPPGGG
- 8 OKC      17-14  .548  113.3  110.7   +2.5     8-5     9-9    11-7     G2  PPGGGPGPGG
- 9 POR      17-14  .548  112.9  110.8   +2.1     7-6    10-8    13-9     P3  GPPPPGGPPP
-10 GS       15-16  .484  113.1  113.8   -0.7    10-4    5-12   10-14     P3  GGGPPPGPPP
+ 7 DEN      18-12  .600  116.4  114.2   +2.2     6-6    12-6    13-8     G4  GPGGPPGGGG
+ 8 OKC      18-14  .562  113.4  110.4   +3.0     8-5    10-9    12-7     G3  PGGGPGPGGG
+ 9 POR      17-15  .531  112.4  110.6   +1.8     7-6    10-9    13-9     P4  PPPPGGPPPP
+10 GS       16-16  .500  112.8  113.5   -0.7    11-4    5-12   11-14     G1  GGPPPGPPPG
   ······································································
 11 PHX      15-16  .484  111.9  113.7   -1.8     7-9     8-7   10-15     P2  PPPGGGGGPP
-12 UTAH      8-24  .250  111.4  117.3   -5.9    3-13    5-11    6-18     P1  PGGPPPPPGP
+12 UTAH      9-24  .273  111.8  117.3   -5.6    3-13    6-11    7-18     G1  GGPPPPPGPG
 13 NO        8-25  .242  112.3  118.5   -6.2    4-15    4-10    7-19     P7  PPGPPPPPPP
-14 LAC       6-24  .200  108.1  116.0   -8.0    5-10    1-14    5-19     P1  PPPPPPPPGP
-15 SAC       4-25  .138  106.8  118.7  -11.9    2-14    2-11    3-21     P3  PPPGPPGPPP
+14 LAC       6-25  .194  108.4  116.1   -7.8    5-11    1-14    5-19     P2  PPPPPPPGPP
+15 SAC       4-26  .133  107.1  118.8  -11.7    2-15    2-11    3-22     P4  PPGPPGPPPP
 
   1-6: playoffs directos · 7-10: play-in · línea de puntos = corte
   Desempates simplificados: % victorias, victorias, diferencia de puntos por partido.
@@ -144,36 +138,36 @@ Power ranking 2026-27
   At./Def.: puntos por encima de la media que anota / evita. Pit.: victorias pitagóricas.
 
    #  Equipo                      Récord    Elo   Neto    At.   Def.  Pit.  Elo (temporada)
-   1  Boston Celtics                23-8   1680   +8.8   +1.0   +7.9  24.5  ▁▁▂▂▂▃▂▂▄▄▅▅▆▅▄▄▃▄▃▃▄▄▅▆▆▇▇▇▇▇▇█
-   2  San Antonio Spurs             27-6   1696   +7.2   +0.6   +6.6  25.5  ▂▁▂▂▂▃▃▃▄▅▇▇██▆▆▆▇▆▆▇▅▆▆▇▆▆▆▇▅▆▆▆▇
-   3  Houston Rockets               22-8   1639   +7.4   +4.0   +3.4  22.7  ▁▂▃▃▄▃▅▅▄▄▄▅▅▅▄▅▄▄▅▆▆▇▇█▆▆▆▇▇█
-   4  Minnesota Timberwolves       21-11   1581   +3.7   +1.5   +2.2  22.3  ▁▃▄▄▃▄▃▄▅▆▆▇▄▅▅▅▅▆▇▅▆▇██▇██▇▅▄▄▃
-   5  Detroit Pistons              18-13   1590   +3.3   -0.4   +3.7  18.6  ▄▅▆▅▆▆█▇▆▆▆▅▆▇▆▅▆▆▅▅▆▄▆▄▃▁▂▁▃▁▂
-   6  Oklahoma City Thunder        17-14   1596   +2.8   +1.0   +1.8  17.9  ▇███▆▆▆▆▇▇▆▅▅▅▅▅▄▄▃▂▂▁▁▂▂▂▁▂▁▁▂
-   7  Los Angeles Lakers            23-8   1580   +2.1   +2.2   -0.1  19.1  ▁▂▂▁▂▁▁▂▃▃▄▅▆▆▇▄▄▄▄▅▄▅▆▅▅▆▇██▆▃
-   8  Memphis Grizzlies            22-11   1520   +3.8   +1.5   +2.3  23.5  ▁▁▂▂▃▄▃▃▃▄▃▄▅▅▅▆▆▆▆▇▇▆▆▇▇▇▇█▇▆▇▇█
-   9  Atlanta Hawks                18-12   1560   +2.6   +1.9   +0.7  17.4  ▂▇▆▅▃▄▂▂▃▃▃▂▁▁▃▃▄▅█▇▆▆▅▆▅▆▆▅▇▆
-  10  Denver Nuggets               17-12   1573   +2.1   +3.7   -1.6  15.8  ██▅▆▇▆▇▇▆▇▇▆▆▇▇▅▅▄▄▃▃▁▂▃▂▁▃▆▇
-  11  New York Knicks              15-16   1578   +2.1   -3.5   +5.6  17.3  ██▇▇▇▇▇▇██▇▇▇▇▇███▇▆▅▄▃▄▃▄▄▃▃▁▁
-  12  Orlando Magic                16-14   1522   +0.4   -2.8   +3.3  15.6  ▆▄▆▄▅▄▃▂▁▂▃▃▅▄▄▂▁▂▄▄▆▅▇█▆▆▆▆▅▅
-  13  Miami Heat                   20-11   1522   -0.2   +4.0   -4.2  15.7  ▃▂▂▁▂▃▂▂▂▂▂▃▄▅▅▆▆▆▇▇▇▆▇██▇███▅▅
-  14  Portland Trail Blazers       17-14   1511   +1.4   +0.0   +1.3  17.5  ▂▃▄▁▂▃▄▄▃▄▅▆▅▅▅▅▇▇██▇▇▆▄▃▂▃▄▂▂▁
-  15  Dallas Mavericks             19-11   1509   +1.8   +2.0   -0.1  17.5  ▁▂▂▂▄▄▃▃▃▄▄▃▃▃▄▄▄▆▆▅▅▅▆▆▇▆▇▇██
-  16  Philadelphia 76ers           20-11   1519   -1.0   -1.0   -0.0  14.2  ▅▅▆▅▅▆▆▇█▇▇▆▆▇▇██▆▇█▇▇█▇▆▄▃▃▂▁▃
-  17  Indiana Pacers               14-17   1477   +0.5   +0.8   -0.2  16.6  ▃▂▃▂▂▂▁▁▁▁▁▁▂▂▁▁▁▂▁▁▂▃▅▄▅▆▆▆▆██
-  18  Cleveland Cavaliers          14-17   1511   -1.0   +2.5   -3.5  14.1  ▇▇▇▇▇█▇▇█▇▇█▇▇▇▇▇▆▆▅▃▄▃▂▁▁▂▂▂▃▃
-  19  Phoenix Suns                 15-16   1495   -1.0   -0.8   -0.2  13.8  ▅▅▅▄▄▂▃▄▃▄▅▄▆▇██▇▆▅▄▄▃▂▁▃▅▅▆█▄▄
-  20  Toronto Raptors              12-19   1472   -0.9   -1.3   +0.4  14.1  ▇█▇█▇▇▇▇▇▆▅▅▄▄▃▄▃▃▄▄▃▄▄▄▃▃▃▄▃▁▁
-  21  Charlotte Hornets            12-18   1499   -1.4   -4.8   +3.4  11.5  █▆▆▇▆▅▅▄▄▃▃▃▃▃▂▂▂▁▂▁▁▁▁▂▂▃▂▃▃▄
-  22  Golden State Warriors        15-16   1462   -1.2   -0.1   -1.1  14.8  ▂▁▁▃▄▅▅▆▇▇██▇▆▅▃▄▄▄▄▃▃▄▅▅▄▄▄▃▃▂
-  23  Chicago Bulls                13-18   1450   -1.8   +3.2   -5.0  12.6  ▃▃▃▂▂▂▂▁▁▁▂▃▃▄▄▃▄▅▅▆▅▃▄▅▅▅▆▆▅██
-  24  Brooklyn Nets                12-19   1384   -3.7   -2.5   -1.1  11.6  ▃▃▁▁▁▂▂▃▃▂▅▄▄▂▂▂▂▂▃▂▄▆▆▆▇▇▆▆███
-  25  Utah Jazz                     8-24   1365   -4.3   +0.4   -4.6  10.5  ▅▅▅▄▄▃▃▃▂▂▂▁▁▁▄▆▆▅▅▅▅▆▆▇█▇▇▆▆▆█▇
-  26  LA Clippers                   6-24   1392   -5.6   -3.4   -2.2   8.1  ███▇▇▆▆▆▆▆▆▆▄▄▄▄▃▃▃▄▄▄▃▃▃▃▂▁▂▁
-  27  Washington Wizards           12-20   1347   -4.8   -1.4   -3.5  10.6  ▂▁▂▂▂▅▇▆▆▅▅▄▄▃▂▃▄▇▇▅▄▄▆▆▆▅▅▆▆▇▆█
-  28  New Orleans Pelicans          8-25   1343   -5.9   -0.7   -5.2  10.6  ▇▆▆▆▆▇███▇▆▄▃▂▄▃▃▃▃▃▃▄▃▃▃▄▃▃▂▂▂▁▁
-  29  Milwaukee Bucks               5-27   1324   -7.9   -2.0   -5.9   6.8  █▇▇▇▆▅▅▅▄▄▃▃▃▂▂▂▂▃▂▂▃▄▆▅▄▃▃▃▂▁▁▁
-  30  Sacramento Kings              4-25   1303   -9.5   -4.5   -5.0   5.4  ██▇▆▆▅▇▆▆▅▅▄▄▃▃▄▃▃▂▂▁▁▂▁▁▂▂▂▁
+   1  Boston Celtics                23-8   1680   +8.8   +1.0   +7.8  24.5  ▁▁▂▂▂▃▂▂▄▄▅▅▆▅▄▄▃▄▃▃▄▄▅▆▆▇▇▇▇▇▇█
+   2  San Antonio Spurs             28-6   1703   +8.1   +1.2   +6.9  26.9  ▂▁▂▂▂▃▃▃▄▅▇▇██▆▆▆▇▆▆▇▅▆▆▇▆▆▆▇▅▆▆▆▇█
+   3  Houston Rockets               22-9   1623   +6.7   +3.6   +3.1  22.8  ▁▂▃▃▄▃▅▅▄▄▄▅▅▅▄▅▄▄▅▆▆▇▇█▆▆▆▇▇█▆
+   4  Oklahoma City Thunder        18-14   1612   +3.5   +1.3   +2.2  19.0  ▇███▆▆▆▆▇▇▆▅▅▅▅▅▄▄▃▂▂▁▁▂▂▂▁▂▁▁▂▃
+   5  Detroit Pistons              19-13   1594   +3.4   -0.7   +4.0  19.3  ▄▅▆▅▆▆█▇▆▆▆▅▆▇▆▅▆▆▅▅▆▄▆▄▃▁▂▁▃▁▂▂
+   6  Minnesota Timberwolves       21-12   1577   +3.7   +1.3   +2.4  22.8  ▁▃▄▄▃▄▃▄▅▆▆▇▄▅▅▅▅▆▇▅▆▇██▇██▇▅▄▄▃▃
+   7  Los Angeles Lakers            24-8   1585   +2.5   +2.1   +0.4  20.0  ▁▂▂▁▂▁▁▂▃▃▄▅▆▆▇▄▄▄▄▅▄▅▆▅▅▆▇██▆▃▄
+   8  Denver Nuggets               18-12   1579   +2.8   +4.0   -1.2  17.0  ██▅▆▇▆▇▇▆▇▇▆▆▇▇▅▅▄▄▃▃▁▂▃▂▁▃▆▇█
+   9  New York Knicks              16-16   1581   +2.1   -3.4   +5.5  18.1  ██▇▇▇▇▇▇██▇▇▇▇▇███▇▆▅▄▃▄▃▄▄▃▃▁▁▁
+  10  Memphis Grizzlies            22-12   1515   +3.5   +1.1   +2.4  23.7  ▁▁▂▂▃▄▃▃▃▄▃▄▅▅▅▆▆▆▆▇▇▆▆▇▇▇▇█▇▆▇▇██
+  11  Atlanta Hawks                18-13   1553   +1.7   +1.6   +0.1  16.8  ▂▇▆▅▃▄▂▂▃▃▃▂▁▁▃▃▄▅█▇▆▆▅▆▅▆▆▅▇▆▅
+  12  Orlando Magic                17-14   1525   +0.7   -3.0   +3.7  16.8  ▆▄▆▄▅▄▃▂▁▂▃▃▅▄▄▂▁▂▄▄▆▅▇█▆▆▆▆▅▅▆
+  13  Dallas Mavericks             19-11   1509   +1.9   +2.0   -0.1  17.5  ▁▂▂▂▄▄▃▃▃▄▄▃▃▃▄▄▄▆▆▅▅▅▆▆▇▆▇▇██
+  14  Portland Trail Blazers       17-15   1508   +1.3   -0.3   +1.6  17.8  ▃▃▄▂▂▃▄▄▃▅▅▆▅▅▆▅▇▇██▇▇▆▄▃▂▃▄▂▂▁▁
+  15  Cleveland Cavaliers          15-17   1515   -0.7   +2.6   -3.2  15.2  ▇▇▇▇▇█▇▇█▇▇█▇▇▇▇▇▆▆▅▃▄▃▂▁▁▂▂▂▃▃▃
+  16  Miami Heat                   20-12   1514   -0.5   +4.3   -4.8  16.0  ▃▂▂▁▂▃▂▂▂▂▂▃▄▅▅▆▆▆▇▇▇▆▇██▇███▅▅▄
+  17  Philadelphia 76ers           21-11   1521   -1.1   -0.8   -0.4  14.8  ▅▅▆▅▅▆▆▇█▇▇▆▆▇▇██▆▇█▇▇█▇▆▄▃▃▂▁▃▄
+  18  Indiana Pacers               14-18   1471   -0.1   +0.4   -0.5  16.4  ▃▂▃▂▂▂▁▁▁▁▁▁▂▂▁▁▁▂▁▁▂▃▅▄▅▆▆▆▆███
+  19  Toronto Raptors              12-19   1472   -0.9   -1.2   +0.4  14.1  ▇█▇█▇▇▇▇▇▆▅▅▄▄▃▄▃▃▄▄▃▄▄▄▃▃▃▄▃▁▁
+  20  Phoenix Suns                 15-16   1495   -0.9   -0.7   -0.2  13.8  ▅▅▅▄▄▂▃▄▃▄▅▄▆▇██▇▆▅▄▄▃▂▁▃▅▅▆█▄▄
+  21  Charlotte Hornets            13-18   1507   -1.3   -4.3   +3.0  12.2  █▆▆▇▆▅▅▄▄▃▃▃▃▃▂▂▂▁▂▁▁▁▁▂▂▃▂▃▃▄▄
+  22  Golden State Warriors        16-16   1465   -1.0   -0.2   -0.8  15.3  ▂▁▁▃▄▅▅▆▇▇██▇▆▅▃▄▄▄▄▃▃▄▅▅▄▄▄▃▃▂▃
+  23  Chicago Bulls                13-18   1450   -1.8   +3.1   -5.0  12.6  ▃▃▃▂▂▂▂▁▁▁▂▃▃▄▄▃▄▅▅▆▅▃▄▅▅▅▆▆▅██
+  24  Brooklyn Nets                12-20   1381   -3.7   -2.4   -1.3  11.8  ▃▃▁▁▁▂▂▃▃▂▅▄▄▂▂▂▂▂▃▂▄▆▆▆▇▇▆▆████
+  25  Utah Jazz                     9-24   1370   -4.1   +0.6   -4.8  11.1  ▅▅▅▄▄▃▃▃▂▂▂▁▁▁▄▆▆▅▅▅▅▆▆▇█▇▇▆▆▆█▇█
+  26  LA Clippers                   6-25   1389   -5.5   -3.2   -2.4   8.5  ███▇▇▆▆▆▆▆▆▆▅▄▄▄▄▃▃▄▄▄▃▃▃▃▂▁▂▁▁
+  27  Washington Wizards           12-21   1343   -5.3   -1.7   -3.6  10.5  ▂▁▂▂▂▅▇▆▆▅▅▄▄▃▂▃▄▇▇▅▄▄▆▆▆▅▅▆▆▇▆█▇
+  28  New Orleans Pelicans          8-25   1343   -5.8   -0.6   -5.2  10.6  ▇▆▆▆▆▇███▇▆▄▃▂▄▃▃▃▃▃▃▄▃▃▃▄▃▃▂▂▂▁▁
+  29  Milwaukee Bucks               5-28   1321   -8.3   -2.5   -5.8   6.8  █▇▇▇▆▆▅▅▄▄▄▃▃▃▂▂▂▃▂▂▃▅▆▅▄▄▃▃▃▂▂▁▁
+  30  Sacramento Kings              4-26   1298   -9.4   -4.2   -5.2   5.7  ██▇▆▆▅▇▆▆▅▅▄▄▃▃▄▄▃▃▂▂▁▂▁▁▂▂▂▂▁
 
-  Ventaja de campo estimada: +1.1 pts · media de la liga 112.6 pts por equipo
+  Ventaja de campo estimada: +1.2 pts · media de la liga 112.6 pts por equipo
 ```

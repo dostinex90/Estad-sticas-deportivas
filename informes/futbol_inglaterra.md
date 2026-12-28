@@ -1,18 +1,15 @@
 # Premier League: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-27 16:20 UTC_
+_Actualizado automáticamente: 2026-12-28 20:10 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(7 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-27 Coventry vs Chelsea                              27%   26%   47%    55%   58%  1-1
-  2026-12-27 Man United vs Nottm Forest                       52%   25%   23%    54%   56%  1-1
-  2026-12-27 Crystal Palace vs Arsenal                        21%   26%   53%    52%   54%  1-1
   2026-12-29 Hull vs Leeds                                    26%   27%   47%    50%   54%  1-1
   2026-12-29 Tottenham vs Brighton                            35%   28%   37%    49%   54%  1-1
   2026-12-29 Everton vs Man City                              28%   27%   45%    52%   56%  1-1
@@ -25,6 +22,9 @@ Pronósticos de los próximos 15 partidos
   2026-12-30 Ipswich vs Chelsea                               26%   26%   48%    55%   58%  1-1
   2027-01-01 Leeds vs Everton                                 44%   28%   28%    49%   54%  1-1
   2027-01-02 Brighton vs Man United                           43%   27%   31%    54%   58%  1-1
+  2027-01-02 Brentford vs Crystal Palace                      50%   26%   24%    54%   56%  1-1
+  2027-01-02 Arsenal vs Ipswich                               78%   15%    7%    63%   46%  2-0
+  2027-01-02 Sunderland vs Hull                               54%   25%   21%    51%   53%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```

@@ -1,30 +1,30 @@
 # Primeira Liga: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-27 16:20 UTC_
+_Actualizado automáticamente: 2026-12-28 20:10 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(1 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
+(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
 
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
-  2026-12-27 Guimaraes vs Rio Ave                             49%   27%   24%    47%   51%  1-1
-  2026-12-27 Casa Pia vs Famalicao                            26%   28%   46%    45%   50%  1-1
-  2026-12-27 Porto vs Nacional                                79%   15%    6%    62%   43%  2-0
-  2026-12-27 Santa Clara vs Estrela                           46%   28%   25%    45%   50%  1-1
-  2026-12-27 Moreirense vs Academico Viseu                    37%   29%   34%    47%   53%  1-1
-  2026-12-27 Benfica vs Sp Lisbon                             43%   28%   30%    51%   55%  1-1
-  2026-12-27 Gil Vicente vs Arouca                            42%   29%   29%    44%   50%  1-1
-  2026-12-27 Maritimo vs Sp Braga                             19%   25%   56%    51%   51%  1-1
-  2026-12-27 Estoril vs Alverca                               41%   28%   31%    48%   53%  1-1
   2027-01-10 Sp Braga vs Porto                                26%   28%   46%    47%   52%  1-1
   2027-01-10 Estrela vs Estoril                               41%   28%   31%    48%   54%  1-1
   2027-01-10 Famalicao vs Guimaraes                           45%   29%   27%    45%   50%  1-1
   2027-01-10 Nacional vs Gil Vicente                          31%   29%   40%    45%   51%  1-1
   2027-01-10 Rio Ave vs Moreirense                            39%   29%   32%    46%   52%  1-1
   2027-01-10 Arouca vs Benfica                                13%   22%   65%    54%   49%  0-2
+  2027-01-10 Alverca vs Maritimo                              46%   28%   26%    48%   53%  1-1
+  2027-01-10 Academico Viseu vs Casa Pia                      51%   27%   23%    48%   51%  1-1
+  2027-01-10 Sp Lisbon vs Santa Clara                         73%   18%    9%    56%   45%  2-0
+  2027-01-17 Famalicao vs Estoril                             52%   26%   22%    49%   52%  1-1
+  2027-01-17 Sp Lisbon vs Estrela                             79%   14%    6%    64%   45%  2-0
+  2027-01-17 Sp Braga vs Moreirense                           61%   24%   15%    50%   48%  1-0
+  2027-01-17 Rio Ave vs Gil Vicente                           32%   29%   39%    45%   52%  1-1
+  2027-01-17 Casa Pia vs Maritimo                             40%   29%   31%    46%   52%  1-1
+  2027-01-17 Nacional vs Santa Clara                          32%   30%   38%    43%   50%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
