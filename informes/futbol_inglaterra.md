@@ -1,30 +1,28 @@
 # Premier League: pronósticos y clasificación
 
-_Actualizado automáticamente: 2026-12-28 20:10 UTC_
+_Actualizado automáticamente: 2026-12-29 17:23 UTC_
 
 ## Pronósticos de los próximos partidos
 
 ```
-(10 partidos ya disputados aún no tienen resultado en la fuente; se omiten)
-
 Pronósticos de los próximos 15 partidos
 ═══════════════════════════════════════
   Fecha      Partido                                            1     X     2   +2.5    AM  Marcador
   2026-12-29 Hull vs Leeds                                    26%   27%   47%    50%   54%  1-1
-  2026-12-29 Tottenham vs Brighton                            35%   28%   37%    49%   54%  1-1
-  2026-12-29 Everton vs Man City                              28%   27%   45%    52%   56%  1-1
-  2026-12-30 Fulham vs Arsenal                                24%   27%   49%    48%   52%  1-1
-  2026-12-30 Coventry vs Brentford                            28%   27%   45%    53%   57%  1-1
-  2026-12-30 Newcastle vs Nottm Forest                        45%   27%   28%    51%   55%  1-1
-  2026-12-30 Man United vs Sunderland                         59%   23%   18%    56%   54%  1-1
-  2026-12-30 Crystal Palace vs Bournemouth                    34%   27%   39%    52%   57%  1-1
-  2026-12-30 Aston Villa vs Liverpool                         41%   27%   32%    53%   57%  1-1
-  2026-12-30 Ipswich vs Chelsea                               26%   26%   48%    55%   58%  1-1
+  2026-12-29 Tottenham vs Brighton                            34%   28%   38%    49%   55%  1-1
+  2026-12-29 Everton vs Man City                              27%   27%   46%    52%   56%  1-1
+  2026-12-30 Fulham vs Arsenal                                23%   27%   50%    49%   52%  1-1
+  2026-12-30 Coventry vs Brentford                            28%   27%   45%    52%   56%  1-1
+  2026-12-30 Newcastle vs Nottm Forest                        45%   27%   28%    50%   55%  1-1
+  2026-12-30 Man United vs Sunderland                         59%   24%   18%    55%   54%  1-1
+  2026-12-30 Crystal Palace vs Bournemouth                    33%   27%   39%    52%   57%  1-1
+  2026-12-30 Aston Villa vs Liverpool                         40%   27%   32%    53%   57%  1-1
+  2026-12-30 Ipswich vs Chelsea                               26%   26%   48%    54%   57%  1-1
   2027-01-01 Leeds vs Everton                                 44%   28%   28%    49%   54%  1-1
-  2027-01-02 Brighton vs Man United                           43%   27%   31%    54%   58%  1-1
-  2027-01-02 Brentford vs Crystal Palace                      50%   26%   24%    54%   56%  1-1
-  2027-01-02 Arsenal vs Ipswich                               78%   15%    7%    63%   46%  2-0
-  2027-01-02 Sunderland vs Hull                               54%   25%   21%    51%   53%  1-1
+  2027-01-02 Brighton vs Man United                           43%   27%   30%    54%   58%  1-1
+  2027-01-02 Brentford vs Crystal Palace                      50%   26%   24%    53%   56%  1-1
+  2027-01-02 Arsenal vs Ipswich                               77%   16%    7%    62%   46%  2-0
+  2027-01-02 Sunderland vs Hull                               54%   25%   20%    51%   53%  1-1
 
   +2.5 = más de 2.5 goles · AM = marcan ambos
 ```
@@ -36,26 +34,26 @@ Clasificación general
 ═════════════════════
   #  Equipo          PJ   G   E   P   GF   GC   DG  Pts   PPP  Forma
 ─────────────────────────────────────────────────────────────────────
-  1  Arsenal         16  11   4   1   28   14  +14   37  2.31  EEEGG
-  2  Man City        16   9   4   3   32   21  +11   31  1.94  EGEEG
-  3  Brighton        16   9   3   4   32   11  +21   30  1.88  PEEGG
-  4  Liverpool       16   8   5   3   23   16   +7   29  1.81  EGPEG
-  5  Leeds           16   7   6   3   22   12  +10   27  1.69  GPGEG
-  6  Brentford       16   6   7   3   29   17  +12   25  1.56  GEEGP
-  7  Aston Villa     16   6   7   3   29   23   +6   25  1.56  EGEGG
-  8  Newcastle       16   7   4   5   25   21   +4   25  1.56  GGPGG
-  9  Hull            16   6   6   4   22   16   +6   24  1.50  GEGGP
- 10  Chelsea         16   7   2   7   30   29   +1   23  1.44  PGGEP
- 11  Bournemouth     16   6   5   5   22   22   +0   23  1.44  GEPPE
- 12  Tottenham       16   5   5   6   17   17   +0   20  1.25  GEEPP
- 13  Nottm Forest    16   4   6   6   17   21   -4   18  1.12  GEEEG
- 14  Everton         16   4   6   6   18   23   -5   18  1.12  EPEPP
- 15  Coventry        16   5   1  10   17   34  -17   16  1.00  PGPPE
- 16  Sunderland      16   3   5   8   14   25  -11   14  0.88  PPGEE
- 17  Fulham          16   2   7   7   15   23   -8   13  0.81  PEEPP
- 18  Crystal Palace  16   3   3  10   22   38  -16   12  0.75  PPEGE
- 19  Ipswich         16   3   3  10   18   35  -17   12  0.75  EPPPP
- 20  Man United      16   2   5   9   21   35  -14   11  0.69  PPGPP
+  1  Arsenal         17  11   5   1   29   15  +14   38  2.24  EEGGE
+  2  Man City        17  10   4   3   34   22  +12   34  2.00  GEEGG
+  3  Brighton        17  10   3   4   36   11  +25   33  1.94  EEGGG
+  4  Liverpool       17   8   6   3   24   17   +7   30  1.76  GPEGE
+  5  Aston Villa     17   7   7   3   31   23   +8   28  1.65  GEGGG
+  6  Leeds           17   7   6   4   22   14   +8   27  1.59  PGEGP
+  7  Brentford       17   6   8   3   29   17  +12   26  1.53  EEGPE
+  8  Chelsea         17   8   2   7   33   30   +3   26  1.53  GGEPG
+  9  Hull            17   6   7   4   23   17   +6   25  1.47  EGGPE
+ 10  Newcastle       17   7   4   6   26   23   +3   25  1.47  GPGGP
+ 11  Tottenham       17   6   5   6   18   17   +1   23  1.35  EEPPG
+ 12  Bournemouth     17   6   5   6   22   23   -1   23  1.35  EPPEP
+ 13  Nottm Forest    17   4   6   7   17   23   -6   18  1.06  EEEGP
+ 14  Everton         17   4   6   7   18   25   -7   18  1.06  PEPPP
+ 15  Sunderland      17   4   5   8   16   25   -9   17  1.00  PGEEG
+ 16  Coventry        17   5   1  11   18   37  -19   16  0.94  GPPEP
+ 17  Man United      17   3   5   9   23   35  -12   14  0.82  PGPPG
+ 18  Fulham          17   2   7   8   15   27  -12   13  0.76  EEPPP
+ 19  Crystal Palace  17   3   4  10   23   39  -16   13  0.76  PEGEE
+ 20  Ipswich         17   3   4  10   18   35  -17   13  0.76  PPPPE
 ```
 
 ## Ranking de fuerza
@@ -67,24 +65,24 @@ Ranking de fuerza
   DG esp.: diferencia de goles esperada por partido contra un rival medio en campo neutral.
 
    #  Equipo            Elo  Ataque  Defensa  DG esp.  Tendencia Elo
-   1  Arsenal          1698    1.20     0.65    +0.77  ▁▂▄▅▇█▇▆▆▅▇█
-   2  Man City         1653    1.27     0.82    +0.63  ▆██▆▄▂▁▁▂▂▂▂
-   3  Brighton         1580    1.16     0.79    +0.52  ▁▄▆▃▆█▅▂▂▂▃▅
-   4  Liverpool        1568    1.15     0.90    +0.35  ▃▁▃▅▄▅▇▇█▅▅▆
-   5  Aston Villa      1566    1.11     0.99    +0.17  ▁▁▂▄▄▄▃▃▄▄▆█
-   6  Brentford        1554    1.01     1.00    +0.01  ▂▃▁▁▂▁▃▆▆▆█▅
-   7  Leeds            1552    0.95     0.87    +0.11  ▃▃▃▃▁▂▅▆▅▆▆█
-   8  Bournemouth      1549    1.12     0.90    +0.31  ▃▁▂▄▅▆▇██▆▅▅
-   9  Hull             1545    0.92     1.08    -0.23  ▄▃▂▂▂▁▃▄▄▇█▇
-  10  Newcastle        1529    1.03     1.01    +0.03  ▄▂▁▃▂▂▂▄▅▃▅█
-  11  Man United       1495    1.28     1.07    +0.29  ███▆▅▅▄▂▁▂▁▁
-  12  Nottm Forest     1492    0.94     0.88    +0.08  ▇▄▃▃▁▅▄▅▆▆▆█
-  13  Chelsea          1492    1.17     1.05    +0.17  ▃▅█▅▇▅▂▁▂▅▆▃
-  14  Tottenham        1468    0.97     0.88    +0.12  ▁▂▃▅▆▅▆███▇▇
-  15  Everton          1464    0.96     0.98    -0.03  ▇█▅▃▆█▅▅▄▄▃▁
-  16  Fulham           1455    0.90     0.92    -0.03  ▃▁▄▆▇▇█▆▆▇▄▁
-  17  Sunderland       1442    0.79     0.98    -0.26  █▆▄▄▂▄▄▂▁▃▃▃
-  18  Coventry         1439    0.86     1.27    -0.57  ▆█▆▄▆▄▅▄▅▄▁▂
-  19  Ipswich          1418    0.83     1.31    -0.68  ▇██▇█▇▅▅▄▄▂▁
-  20  Crystal Palace   1400    0.91     1.22    -0.43  ▇█▇▅▄▃▂▂▁▂▃▃
+   1  Arsenal          1692    1.20     0.64    +0.78  ▁▃▄▇█▇▆▅▄▇█▆
+   2  Man City         1661    1.28     0.82    +0.63  ██▆▄▂▁▁▂▂▂▂▃
+   3  Brighton         1595    1.20     0.78    +0.58  ▃▅▂▆█▄▁▂▁▃▅█
+   4  Aston Villa      1578    1.13     0.99    +0.19  ▁▂▃▃▃▃▃▄▃▅▇█
+   5  Liverpool        1569    1.17     0.90    +0.37  ▁▃▅▄▅▇▇█▅▅▆▆
+   6  Brentford        1551    0.98     0.98    -0.00  ▃▁▁▂▁▃▆▆▆█▅▅
+   7  Hull             1544    0.91     1.10    -0.26  ▃▂▂▂▁▃▄▄▇█▇▇
+   8  Leeds            1540    0.95     0.88    +0.09  ▃▃▃▁▂▅▆▅▆▆█▆
+   9  Bournemouth      1538    1.11     0.90    +0.30  ▁▂▄▅▆▇██▆▅▅▃
+  10  Newcastle        1521    1.04     1.02    +0.03  ▂▁▃▂▂▂▄▅▃▅█▇
+  11  Man United       1507    1.27     1.07    +0.28  ██▆▅▅▄▂▁▂▁▁▂
+  12  Chelsea          1507    1.18     1.05    +0.18  ▅█▅▇▅▂▁▂▅▆▃▆
+  13  Nottm Forest     1479    0.93     0.88    +0.08  ▄▃▃▁▅▄▅▆▆▆█▅
+  14  Tottenham        1479    0.97     0.87    +0.13  ▁▂▄▆▅▆███▇▆▇
+  15  Sunderland       1460    0.81     0.96    -0.21  █▆▆▃▅▆▂▁▄▄▃█
+  16  Everton          1446    0.94     1.00    -0.08  █▆▅▇█▆▆▅▅▄▃▁
+  17  Fulham           1440    0.89     0.96    -0.09  ▄▅▇▇▇█▇▇▇▅▃▁
+  18  Coventry         1424    0.86     1.27    -0.58  █▆▅▆▅▆▄▆▅▂▃▁
+  19  Ipswich          1420    0.78     1.26    -0.66  ██▇█▇▅▅▄▄▂▁▁
+  20  Crystal Palace   1406    0.90     1.22    -0.44  █▇▅▄▃▂▂▁▂▃▃▄
 ```
