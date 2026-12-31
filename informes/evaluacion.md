@@ -1,6 +1,6 @@
 # Precisión de los modelos
 
-_Actualizado automáticamente: 2026-12-30 19:31 UTC_
+_Actualizado automáticamente: 2026-12-31 17:19 UTC_
 
 ## LaLiga (temporada en curso)
 
@@ -39,20 +39,20 @@ Validación histórica del modelo (sin mirar el futuro)
   Brier, log-loss y RPS: menor es mejor. RPS es la métrica estándar para 1X2.
 
                                Partidos  Acierto   Brier  LogLoss     RPS
-  Modelo Poisson                    170    44.7%   0.625    1.039   0.209
-  Referencia (frecuencias)          170    42.4%   0.657    1.084   0.224
-  Modelo (partidos c/cuotas)        170    44.7%   0.625    1.039   0.209
-  Mercado de apuestas               170    48.2%   0.621    1.032   0.207
+  Modelo Poisson                    180    45.6%   0.621    1.034   0.207
+  Referencia (frecuencias)          180    40.6%   0.661    1.091   0.226
+  Modelo (partidos c/cuotas)        180    45.6%   0.621    1.034   0.207
+  Mercado de apuestas               180    49.4%   0.614    1.022   0.203
 
-  Acierto en más/menos de 2.5 goles: 52.4% (170 partidos)
+  Acierto en más/menos de 2.5 goles: 52.8% (180 partidos)
 
 ── Calibración (¿lo que el modelo dice 60% ocurre ~60%?) ───────
   Predicho  0-10 %  media   7.6%  →  real   0.0%  (5)
-  Predicho 10-20 %  media  16.5%  →  real  13.5%  (37)
-  Predicho 20-30 %  media  25.9%  →  real  28.3%  (244)
-  Predicho 30-40 %  media  35.0%  →  real  34.5%  (87)
-  Predicho 40-50 %  media  45.0%  →  real  42.3%  (78)
-  Predicho 50-60 %  media  54.5%  →  real  48.7%  (39)
+  Predicho 10-20 %  media  16.6%  →  real  13.2%  (38)
+  Predicho 20-30 %  media  26.0%  →  real  27.7%  (260)
+  Predicho 30-40 %  media  35.0%  →  real  34.8%  (92)
+  Predicho 40-50 %  media  45.0%  →  real  42.9%  (84)
+  Predicho 50-60 %  media  54.5%  →  real  51.2%  (41)
   Predicho 60-70 %  media  63.8%  →  real  60.0%  (15)
   Predicho 70-80 %  media  75.8%  →  real 100.0%  (4)
   Predicho 80-90 %  media  80.0%  →  real 100.0%  (1)
@@ -169,12 +169,12 @@ Validación del modelo en 2026 (semana a semana, sin datos futuros)
 ```
 Validación del modelo en 2026-27 (día a día, sin datos futuros)
 ═══════════════════════════════════════════════════════════════
-  Partidos evaluados: 491
-  Acierto ganador (combinado)        █████████████░░░░░░░  66.0%
-  Acierto ganador (solo Elo)         █████████████░░░░░░░  63.7%
-  Acierto ganador (solo ratings)     █████████████░░░░░░░  64.2%
-  Gana siempre el local              ██████████░░░░░░░░░░  51.1%
-  Brier score: 0.216 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.226 · log-loss 0.621
-  Error medio del margen: 11.18 pts · del total: 14.68 pts
+  Partidos evaluados: 497
+  Acierto ganador (combinado)        █████████████░░░░░░░  66.2%
+  Acierto ganador (solo Elo)         █████████████░░░░░░░  64.0%
+  Acierto ganador (solo ratings)     █████████████░░░░░░░  64.4%
+  Gana siempre el local              ██████████░░░░░░░░░░  51.3%
+  Brier score: 0.215 (0.25 = lanzar una moneda; menor es mejor) · solo Elo 0.225 · log-loss 0.619
+  Error medio del margen: 11.11 pts · del total: 14.65 pts
   La base no tiene líneas de apuestas de la NBA, así que no hay comparación con el mercado.
 ```

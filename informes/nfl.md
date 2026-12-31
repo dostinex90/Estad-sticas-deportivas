@@ -1,6 +1,6 @@
 # NFL: pronósticos, playoffs y ranking
 
-_Actualizado automáticamente: 2026-12-30 19:31 UTC_
+_Actualizado automáticamente: 2026-12-31 17:19 UTC_
 
 ## Pronósticos de la próxima semana
 
@@ -8,14 +8,14 @@ _Actualizado automáticamente: 2026-12-30 19:31 UTC_
 Pronósticos semana 17 — 2026
 ════════════════════════════
   Partido     Fecha        Prob. local    Modelo   Mercado   Dif.  Total  Mercado  Bajas
-  BAL @ CIN   2026-12-31         71.4%      -6.9     -10.5   -3.6   52.9     51.5   +0.0
+  BAL @ CIN   2026-12-31         71.7%      -7.0     -10.5   -3.5   52.9     51.5   +0.1
   WAS @ JAX   2027-01-02         79.3%     -10.0      -6.5   +3.5   44.2     43.5   +0.0
   KC @ LAC    2027-01-02         26.8%      +7.6      +7.5   -0.1   39.4     43.5   +0.0
   LV @ ARI    2027-01-03         44.6%      +1.7      +5.5   +3.8   53.2     46.5   +0.0
-  NO @ ATL    2027-01-03         55.4%      -1.7      +2.5   +4.2   45.9     44.5   +0.0
+  NO @ ATL    2027-01-03         55.4%      -1.7      +2.5   +4.2   45.9     45.5   +0.0
   SEA @ CAR   2027-01-03         40.0%      +3.1      +3.5   +0.4   46.7     45.5   +0.0
   DET @ CHI   2027-01-03         57.9%      -2.5      -5.5   -3.0   52.4     49.5   +0.0
-  IND @ CLE   2027-01-03         69.3%      -6.2      -5.5   +0.7   42.5     40.5   +0.0
+  IND @ CLE   2027-01-03         69.3%      -6.2      -6.5   -0.3   42.5     41.5   +0.0
   NYG @ DAL   2027-01-03         54.0%      -1.2      -3.0   -1.8   55.4     53.5   +0.0
   BUF @ MIA   2027-01-03         13.3%     +13.6     +15.5   +1.9   47.9     43.5   +0.0
   DEN @ NE    2027-01-03         34.8%      +4.8      +2.5   -2.3   43.7     38.5   +0.0
@@ -28,6 +28,8 @@ Pronósticos semana 17 — 2026
   Spreads desde el punto de vista del local (negativo = local favorito).
   Dif. = ventaja del modelo para el local respecto al mercado (positivo = el modelo ve mejor al local).
   Bajas = puntos que gana (+) o pierde (−) el local por los lesionados de ambos equipos (parte oficial).
+    BAL @ CIN    bajas CIN: Daxton Hill (CB) -0.4, Dalton Risner (G) -0.2, Swayze Bozeman (LB) -0.2
+    BAL @ CIN    bajas BAL: Kyle Hamilton (S) -0.4, Marlon Humphrey (CB) -0.3, Ronnie Stanley (T) -0.2
 ```
 
 ## Probabilidades de playoffs
